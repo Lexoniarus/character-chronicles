@@ -17,7 +17,7 @@ npm --prefix web run build
 .\.venv\Scripts\python.exe scripts/run_character_checks.py
 ```
 
-Private model, animation and home-asset inputs are required to build a playable package. Copy the build-configuration example supplied with the build wrapper to the sibling `../lokale-daten/build-config.json` and supply your own asset paths. Do not add these inputs or resulting packages to Git.
+Private model, animation and home-asset inputs are required to build a playable package. Copy `build-config.example.json` to the sibling `../lokale-daten/build-config.json` and supply your own asset paths. Do not add these inputs or resulting packages to Git.
 
 ```powershell
 .\.venv\Scripts\python.exe scripts/build_character_chronicles.py
