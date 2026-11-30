@@ -39,6 +39,44 @@ function input(point = { x: 0, z: 0, elevation: 0 }, moving = false, paused = fa
   };
 }
 
+test('avatar updates keep the original seated skirt and body bone poses', () => {
+  const group = new THREE.Group();
+  const hips = new THREE.Bone();
+  hips.name = 'J_Bip_C_Hips';
+  group.add(hips);
+  const bones = [hips];
+  for (const side of ['L', 'R']) {
+    const thigh = new THREE.Bone(), knee = new THREE.Bone();
+    thigh.name = `J_Bip_${side}_UpperLeg`;
+    knee.name = `J_Bip_${side}_LowerLeg`;
+    thigh.position.set(side === 'L' ? .075 : -.075, -.04, 0);
+    knee.position.y = -.38;
+    hips.add(thigh); thigh.add(knee); bones.push(thigh, knee);
+    for (const kind of ['Front', 'Back', 'Side']) {
+      const panel = new THREE.Bone(), tip = new THREE.Bone();
+      panel.name = `J_Sec_${side}_Skirt${kind}_01`;
+      panel.position.set(0, -.04, kind === 'Front' ? .115 : -.11);
+      tip.position.y = -.08;
+      thigh.add(panel); panel.add(tip); bones.push(panel, tip);
+    }
+  }
+  group.updateMatrixWorld(true);
+  const model = new AvatarModel(group, legacyActorMetrics, {
+    idle: new THREE.AnimationClip('Idle', 1, []),
+  }, {
+    humanoid: { getNormalizedBoneNode: () => null },
+    update() {},
+  });
+  for (const bone of bones)
+    if (bone.name.endsWith('UpperLeg')) bone.rotation.x = -Math.PI / 2;
+  const transforms = () => bones.map(bone => [
+    ...bone.position.toArray(), ...bone.quaternion.toArray(),
+  ]);
+  const original = transforms();
+  for (let frame = 0; frame < 10; frame++) model.update(.016);
+  assert.deepEqual(transforms(), original);
+});
+
 test('avatar displays confirmed elevated routes and owns facing without moving navigation truth', () => {
   const { avatar } = fixture();
   const start = input({ x: 0, z: 0, elevation: 0 }, true);

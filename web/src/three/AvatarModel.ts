@@ -12,7 +12,6 @@ import { reachArm, type ArmContactOptions } from './ArmContact.ts';
 import { AvatarSpringController } from './AvatarSpringController.ts';
 import { AvatarMouthAnchor } from './AvatarMouthAnchor.ts';
 import { applyAikoModesty } from './AikoModesty.ts';
-import { OutfitPoseController } from './OutfitPoseController.ts';
 import type { AvatarHeadRig } from './AvatarHead.ts';
 import { AvatarFaceBindings } from './AvatarFaceBindings.ts';
 import {
@@ -61,7 +60,6 @@ export class AvatarModel {
   private bodyOwnsHead = false;
   private restoreSpringUpdate?: () => void;
   private mouth: AvatarMouthAnchor;
-  private outfit?: OutfitPoseController;
   private contactPose = new Map<THREE.Object3D, THREE.Quaternion>();
 
   constructor(
@@ -109,7 +107,6 @@ export class AvatarModel {
       vrm?.humanoid.getRawBoneNode?.('head') ?? this.headRig.head ?? undefined,
     );
     this.mouth = new AvatarMouthAnchor(group);
-    if (vrm) this.outfit = new OutfitPoseController(group);
     const manager = vrm?.springBoneManager;
     if (manager) {
       const advance = manager.update;
@@ -149,7 +146,6 @@ export class AvatarModel {
       }
     }
     this.vrm?.update(dt);
-    this.outfit?.update();
     this.group.updateWorldMatrix(true, true);
     const mouthContact = contact && contact.weight > 0 ? contact : undefined;
     const activeContact =
