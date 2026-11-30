@@ -1,0 +1,127 @@
+.debug-toggle {
+  position: fixed;
+  left: 8px;
+  top: 110px;
+  z-index: 30;
+  border: 1px solid #5c6c85;
+  border-radius: 8px;
+  padding: 6px 10px;
+  background: #f2f5fc;
+  color: #243451;
+  font: 13px system-ui;
+}
+.debug-toggle.debug-paused {
+  background: #fff0bf;
+}
+.debug-drawer {
+  position: fixed;
+  inset: 8px auto 62px 8px;
+  width: min(500px, calc(100vw - 16px));
+  z-index: 40;
+  box-sizing: border-box;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: #f7f9fc;
+  color: #243451;
+  border: 2px solid #798ba8;
+  border-radius: 10px;
+  padding: 12px;
+  font: 13px/1.4 system-ui;
+  box-shadow: 0 5px 24px #17243a45;
+  touch-action: pan-y;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.debug-drawer[hidden] {
+  display: none;
+}
+.debug-simulation-paused .game-view *,
+.debug-simulation-paused .game-flight *,
+.debug-simulation-paused .bj-dealer {
+  animation-play-state: paused !important;
+}
+.debug-drawer header,
+.debug-controls,
+.debug-value {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.debug-drawer header {
+  justify-content: space-between;
+}
+.debug-drawer h2 {
+  font-size: 17px;
+  margin: 0;
+}
+.debug-drawer h3 {
+  margin: 14px 0 6px;
+}
+.debug-controls {
+  flex-wrap: wrap;
+}
+.aiko-room .debug-drawer button {
+  min-height: 44px;
+  padding: 6px 9px;
+  margin: 3px 0;
+  background: #e8edf8;
+  color: #243451;
+  border: 1px solid #798ba8;
+  border-radius: 6px;
+  font: inherit;
+}
+.debug-drawer label {
+  display: block;
+  flex: 1;
+}
+.debug-drawer input,
+.debug-drawer select,
+.debug-drawer textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  background: white;
+  color: #243451;
+  border: 1px solid #9aa9c0;
+  border-radius: 4px;
+  padding: 7px;
+  font: inherit;
+  touch-action: auto;
+}
+.debug-drawer .debug-value {
+  margin: 8px 0;
+  align-items: end;
+}
+.debug-value button {
+  flex: 0 0 155px;
+}
+.debug-facts {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 4px 8px;
+}
+.debug-facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.debug-facts dt {
+  font-weight: 600;
+}
+.debug-status {
+  background: #e8edf8;
+  padding: 8px;
+  border-radius: 6px;
+}
+.debug-log {
+  height: 180px;
+  white-space: pre-wrap;
+}
+@media (max-width: 400px) {
+  .debug-drawer {
+    padding: 8px;
+  }
+  .debug-value button {
+    flex-basis: 135px;
+  }
+}

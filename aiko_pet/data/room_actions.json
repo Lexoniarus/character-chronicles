@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "actions": {
+    "attack": {
+      "duration_ms": 1720,
+      "events": [
+        {
+          "at_ms": 645,
+          "names": [
+            "attack_release"
+          ]
+        }
+      ]
+    },
+    "eat": {
+      "duration_ms": 7420,
+      "events": [
+        {
+          "at_ms": 1260,
+          "names": [
+            "bite"
+          ]
+        },
+        {
+          "at_ms": 3320,
+          "names": [
+            "bite"
+          ]
+        },
+        {
+          "at_ms": 5380,
+          "names": [
+            "bite"
+          ]
+        }
+      ]
+    },
+    "expression-downcast": {
+      "duration_ms": 3950,
+      "events": []
+    },
+    "expression-firm": {
+      "duration_ms": 2850,
+      "events": []
+    },
+    "expression-positive": {
+      "duration_ms": 2700,
+      "events": []
+    },
+    "expression-questioning": {
+      "duration_ms": 3300,
+      "events": []
+    },
+    "expression-worried": {
+      "duration_ms": 3200,
+      "events": []
+    },
+    "failed": {
+      "duration_ms": 2470,
+      "events": []
+    },
+    "hold_item": {
+      "duration_ms": 1000,
+      "events": []
+    },
+    "idle": {
+      "duration_ms": 1280,
+      "events": []
+    },
+    "inspect_hold": {
+      "duration_ms": 1000,
+      "events": []
+    },
+    "inspect_item": {
+      "duration_ms": 2550,
+      "events": [
+        {
+          "at_ms": 400,
+          "names": [
+            "inspect_comment"
+          ]
+        },
+        {
+          "at_ms": 850,
+          "names": [
+            "inspect_emote"
+          ]
+        }
+      ]
+    },
+    "inspect_return": {
+      "duration_ms": 450,
+      "events": []
+    },
+    "jumping": {
+      "duration_ms": 1500,
+      "events": []
+    },
+    "petting": {
+      "duration_ms": 2900,
+      "events": []
+    },
+    "pick_up": {
+      "duration_ms": 1634,
+      "events": [
+        {
+          "at_ms": 855,
+          "names": [
+            "attach_object"
+          ]
+        }
+      ]
+    },
+    "put_down": {
+      "duration_ms": 2334,
+      "events": [
+        {
+          "at_ms": 1184,
+          "names": [
+            "detach_object"
+          ]
+        }
+      ]
+    },
+    "rest-neutral": {
+      "duration_ms": 5650,
+      "events": []
+    },
+    "review": {
+      "duration_ms": 5060,
+      "events": []
+    },
+    "sleep": {
+      "duration_ms": 4000,
+      "events": []
+    },
+    "throw_item": {
+      "duration_ms": 2517,
+      "events": [
+        {
+          "at_ms": 679,
+          "names": [
+            "attach_object"
+          ]
+        },
+        {
+          "at_ms": 1070,
+          "names": [
+            "release_object"
+          ]
+        }
+      ]
+    },
+    "waiting": {
+      "duration_ms": 4570,
+      "events": []
+    },
+    "waving": {
+      "duration_ms": 1135,
+      "events": []
+    },
+    "waving-greeting": {
+      "duration_ms": 1895,
+      "events": []
+    },
+    "rps-cycle": {
+      "duration_ms": 1720,
+      "events": [
+        {
+          "at_ms": 860,
+          "names": [
+            "beat"
+          ]
+        }
+      ]
+    }
+  }
+}

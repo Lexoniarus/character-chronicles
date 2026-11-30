@@ -1,0 +1,276 @@
+{
+  "version": 2,
+  "foods": [
+    {
+      "id": "onigiri",
+      "variants": {
+        "1": {
+          "path": "food/1x/onigiri.png",
+          "pivot": [
+            15.5,
+            25
+          ],
+          "display_path": "display/1x/onigiri.png"
+        },
+        "2": {
+          "path": "food/2x/onigiri.png",
+          "pivot": [
+            31,
+            50
+          ],
+          "display_path": "display/2x/onigiri.png"
+        }
+      },
+      "icon": "icons/64/onigiri.png"
+    },
+    {
+      "id": "taiyaki",
+      "variants": {
+        "1": {
+          "path": "food/1x/taiyaki.png",
+          "pivot": [
+            19.5,
+            24
+          ],
+          "display_path": "display/1x/taiyaki.png"
+        },
+        "2": {
+          "path": "food/2x/taiyaki.png",
+          "pivot": [
+            39,
+            48
+          ],
+          "display_path": "display/2x/taiyaki.png"
+        }
+      },
+      "icon": "icons/64/taiyaki.png"
+    },
+    {
+      "id": "apple",
+      "variants": {
+        "1": {
+          "path": "food/1x/apple.png",
+          "pivot": [
+            13.5,
+            26
+          ],
+          "display_path": "display/1x/apple.png"
+        },
+        "2": {
+          "path": "food/2x/apple.png",
+          "pivot": [
+            27.5,
+            53
+          ],
+          "display_path": "display/2x/apple.png"
+        }
+      },
+      "icon": "icons/64/apple.png"
+    },
+    {
+      "id": "dango",
+      "variants": {
+        "1": {
+          "path": "food/1x/dango.png",
+          "pivot": [
+            12,
+            28
+          ],
+          "display_path": "display/1x/dango.png"
+        },
+        "2": {
+          "path": "food/2x/dango.png",
+          "pivot": [
+            24.5,
+            57
+          ],
+          "display_path": "display/2x/dango.png"
+        }
+      },
+      "icon": "icons/64/dango.png"
+    },
+    {
+      "id": "sandwich",
+      "variants": {
+        "1": {
+          "path": "food/1x/sandwich.png",
+          "pivot": [
+            16,
+            25
+          ],
+          "display_path": "display/1x/sandwich.png"
+        },
+        "2": {
+          "path": "food/2x/sandwich.png",
+          "pivot": [
+            32,
+            49
+          ],
+          "display_path": "display/2x/sandwich.png"
+        }
+      },
+      "icon": "icons/64/sandwich.png"
+    },
+    {
+      "id": "energy_drink",
+      "variants": {
+        "1": {
+          "path": "food/1x/energy_drink.png",
+          "pivot": [
+            10,
+            35
+          ],
+          "display_path": "display/1x/energy_drink.png"
+        },
+        "2": {
+          "path": "food/2x/energy_drink.png",
+          "pivot": [
+            20,
+            70
+          ],
+          "display_path": "display/2x/energy_drink.png"
+        }
+      },
+      "icon": "icons/64/energy_drink.png"
+    },
+    {
+      "id": "donut",
+      "variants": {
+        "1": {
+          "path": "food/1x/donut.png",
+          "pivot": [
+            18.5,
+            30
+          ],
+          "display_path": "display/1x/donut.png"
+        },
+        "2": {
+          "path": "food/2x/donut.png",
+          "pivot": [
+            37,
+            60
+          ],
+          "display_path": "display/2x/donut.png"
+        }
+      },
+      "icon": "icons/64/donut.png"
+    },
+    {
+      "id": "cookie",
+      "variants": {
+        "1": {
+          "path": "food/1x/cookie.png",
+          "pivot": [
+            16.5,
+            30
+          ],
+          "display_path": "display/1x/cookie.png"
+        },
+        "2": {
+          "path": "food/2x/cookie.png",
+          "pivot": [
+            33,
+            60
+          ],
+          "display_path": "display/2x/cookie.png"
+        }
+      },
+      "icon": "icons/64/cookie.png"
+    },
+    {
+      "id": "melonpan",
+      "variants": {
+        "1": {
+          "path": "food/1x/melonpan.png",
+          "pivot": [
+            18.5,
+            29
+          ],
+          "display_path": "display/1x/melonpan.png"
+        },
+        "2": {
+          "path": "food/2x/melonpan.png",
+          "pivot": [
+            37,
+            58
+          ],
+          "display_path": "display/2x/melonpan.png"
+        }
+      },
+      "icon": "icons/64/melonpan.png"
+    },
+    {
+      "id": "cupcake",
+      "variants": {
+        "1": {
+          "path": "food/1x/cupcake.png",
+          "pivot": [
+            14.5,
+            35
+          ],
+          "display_path": "display/1x/cupcake.png"
+        },
+        "2": {
+          "path": "food/2x/cupcake.png",
+          "pivot": [
+            29,
+            70
+          ],
+          "display_path": "display/2x/cupcake.png"
+        }
+      },
+      "icon": "icons/64/cupcake.png"
+    },
+    {
+      "id": "dorayaki",
+      "variants": {
+        "1": {
+          "path": "food/1x/dorayaki.png",
+          "pivot": [
+            18.5,
+            28
+          ],
+          "display_path": "display/1x/dorayaki.png"
+        },
+        "2": {
+          "path": "food/2x/dorayaki.png",
+          "pivot": [
+            37,
+            56
+          ],
+          "display_path": "display/2x/dorayaki.png"
+        }
+      },
+      "icon": "icons/64/dorayaki.png"
+    }
+  ],
+  "weapons": [
+    {
+      "id": "sword",
+      "label": "Schwert",
+      "variants": {
+        "1": {
+          "path": "weapons/1x/sword.png",
+          "pivot": [
+            17.96,
+            81.489
+          ]
+        },
+        "2": {
+          "path": "weapons/2x/sword.png",
+          "pivot": [
+            35.919,
+            162.979
+          ]
+        }
+      }
+    }
+  ],
+  "readables": [
+    {
+      "id": "horoscope_book",
+      "label_key": "ui.horoscope_book",
+      "state_manifest": "horoscope_book/v1/manifest.json"
+    }
+  ]
+}

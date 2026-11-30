@@ -1,0 +1,12 @@
+{
+  "model": "inputs/character/aiko.vrm",
+  "idle": "inputs/character/idle.vrma",
+  "walk": "inputs/character/walk.vrma",
+  "walkStride": 0.8654877403499782,
+  "turns": "inputs/character/turns",
+  "homeAssets": "inputs/home/manifest.json",
+  "actions": "inputs/actions/actions.json",
+  "voiceEngine": "inputs/character/voice",
+  "credits": "inputs/character/CHARACTER_MOTIONS.md",
+  "developerTools": true
+}

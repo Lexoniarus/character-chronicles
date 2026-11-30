@@ -1,0 +1,90 @@
+.room-stage[data-renderer='three'] {
+  position: relative;
+  overflow: hidden;
+}
+.room-stage[data-renderer='three'] > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.three-placeholder-status {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 6px 10px;
+  font-size: 11px;
+  color: #273345;
+  background: #fffc;
+  pointer-events: none;
+}
+.three-view-controls {
+  position: absolute;
+  left: 8px;
+  top: 42px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  max-width: calc(100% - 16px);
+}
+.three-view-controls button {
+  min-height: 36px;
+  padding: 5px 9px;
+  border-radius: 8px;
+  border: 1px solid #a6b5c2;
+  color: #273345;
+  background: #fffef5;
+}
+.room-stage[data-renderer='three'] > canvas.three-game-layer {
+  pointer-events: none;
+}
+
+/* Reserve the center for Aiko and the temporary board instead of room overview. */
+.three-game-active .three-view-controls {
+  visibility: hidden;
+}
+.three-room .room-panel.table-game-panel {
+  inset: 88px auto auto max(8px, env(safe-area-inset-left));
+}
+@media (orientation: portrait) {
+  .three-room .room-panel.table-game-panel {
+    inset: auto max(12px, env(safe-area-inset-right))
+      calc(64px + env(safe-area-inset-bottom)) auto;
+  }
+}
+@media (max-height: 480px) and (orientation: landscape) {
+  .three-room .room-panel.table-game-panel {
+    max-height: min(240px, calc(100dvh - 154px));
+  }
+  .three-room .game-inline-speech {
+    position: relative;
+    width: auto !important;
+    max-width: none;
+    margin: 4px 0;
+    border-width: 8px;
+    padding: 3px 6px;
+    zoom: 1 !important;
+  }
+  .three-room .game-inline-speech p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  .three-room .game-inline-speech::after {
+    display: none;
+  }
+  .three-room .game-inline-prop {
+    position: relative;
+    left: auto !important;
+    top: auto !important;
+    max-width: 100%;
+    margin: 8px auto;
+  }
+  .three-room .game-inline-prop.pet-rps-hand {
+    width: 120px !important;
+  }
+  .three-room .game-inline-prop.mm-safe {
+    width: 148px !important;
+  }
+}

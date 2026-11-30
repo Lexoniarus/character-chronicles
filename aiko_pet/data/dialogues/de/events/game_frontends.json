@@ -1,0 +1,886 @@
+{
+  "catalogue_version": 3,
+  "language": "de",
+  "lines": [
+    {
+      "id": "game_ttt_block-frontend-1",
+      "event": "game_ttt_block",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Warte, warte! Da fehlt dir nur noch ein X! Da muss mein O hin."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_block-frontend-2",
+      "event": "game_ttt_block",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Eine offene Reihe! Mein O muss dazwischen. Aiko hat alles im Blick. Fast."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_player_threat-frontend-1",
+      "event": "game_ttt_player_threat",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Oh! Dir fehlt nur noch ein X. Wenn du die Lücke siehst, hast du mich ..."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_player_threat-frontend-2",
+      "event": "game_ttt_player_threat",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Du könntest die Reihe jetzt vollmachen. Ich gucke mal ganz unauffällig weg."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_finish-frontend-1",
+      "event": "game_ttt_finish",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Da fehlt mir nur noch ein O ... hihi. Gleich hab ich dich!"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_finish-frontend-2",
+      "event": "game_ttt_finish",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Ein O noch. Mein hochkomplizierter Plan besteht gerade aus genau einem Feld."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_fork-frontend-1",
+      "event": "game_ttt_fork",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Zwei Reihen! Du kannst nur eine zumachen. Hihi, diesmal hab ich dich!"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_fork-frontend-2",
+      "event": "game_ttt_fork",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Zwei offene Gewinnwege für mich. Bitte nicht nachzählen. Obwohl ... doch, stimmt!"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_threat-frontend-1",
+      "event": "game_ttt_threat",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Da fehlt mir nur noch ein O. Siehst du die Lücke? Musst du natürlich nicht!"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_threat-frontend-2",
+      "event": "game_ttt_threat",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Meine Reihe ist fast voll. Ich sitze hier völlig unverdächtig. Hihi."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_balanced-frontend-1",
+      "event": "game_ttt_balanced",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Wenn wir beide aufpassen, gewinnt keiner. Hmpf. Ich versuch es trotzdem!"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_balanced-frontend-2",
+      "event": "game_ttt_balanced",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Mein Rechnerkopf meldet: Bei gutem Spiel ein Remis. Ich suche trotzdem eine Falle."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_mistake-frontend-1",
+      "event": "game_ttt_mistake",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Oh. Das O sollte da wohl nicht hin ... Jetzt hast du einen besseren Gewinnweg. Du hast nichts gesehen, ja?"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_mistake-frontend-2",
+      "event": "game_ttt_mistake",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Ich hab mich verrechnet. Hmpf. Mein kleiner Strateginnen-Ruf!"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_player_win-frontend-1",
+      "event": "game_ttt_player_win",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Du hast meine Rechnung durchkreuzt! Gut gespielt. Nächste Runde passe ich besser auf."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_player_win-frontend-2",
+      "event": "game_ttt_player_win",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Deine Reihe ist voll. Hmpf. Ich beantrage eine neue Berechnung. Und eine Revanche!"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_aiko_win-frontend-1",
+      "event": "game_ttt_aiko_win",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Meine Reihe ist voll! Hihi, diesmal hab ich richtig gerechnet. Noch eine?"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_aiko_win-frontend-2",
+      "event": "game_ttt_aiko_win",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Drei O! Das war selbstverständlich höchste Strategie. Ein bisschen Glück zählt auch."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_draw-frontend-1",
+      "event": "game_ttt_draw",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Keine Reihe frei. Mein Rechnerkopf findet das völlig okay. Ich will trotzdem noch eine Runde!"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_draw-frontend-2",
+      "event": "game_ttt_draw",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Remis. Mathematisch sehr ordentlich. Für meinen großen Sieg leider etwas unpraktisch."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_mistake_draw-frontend-1",
+      "event": "game_ttt_mistake_draw",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Mit dem anderen Zug hätte ich gewinnen können. Jetzt ist wieder ein Remis drin ... verrechnet!"
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_forced_aiko-frontend-1",
+      "event": "game_ttt_forced_aiko",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Ich habe noch einen Gewinnweg! Jetzt bloß nicht selbst das falsche Feld erwischen ..."
+        }
+      ]
+    },
+    {
+      "id": "game_ttt_forced_player-frontend-1",
+      "event": "game_ttt_forced_player",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Du hast einen Gewinnweg. Wenn du richtig weiterspielst, kann ich dich nicht mehr stoppen. Du musst ihn aber finden!"
+        }
+      ]
+    },
+    {
+      "id": "game_mm_snack_win-frontend-1",
+      "event": "game_mm_snack_win",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Geschafft! Du hast meinen Pausensnack befreit. Hihi, genau dafür brauchte ich dich!"
+        }
+      ]
+    },
+    {
+      "id": "game_mm_snack_win-frontend-2",
+      "event": "game_mm_snack_win",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Code geknackt, Donut gerettet! Höchst wichtige gemeinsame Mission."
+        }
+      ]
+    },
+    {
+      "id": "game_mm_spare_key-frontend-1",
+      "event": "game_mm_spare_key",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Psst ... ich habe einen Ersatzschlüssel. Mein Donut muss ja nicht auf meine Geheimniskrämerei warten!"
+        }
+      ]
+    },
+    {
+      "id": "game_mm_spare_key-frontend-2",
+      "event": "game_mm_spare_key",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die Versuche sind aufgebraucht. Zum Glück kennt die Snackbesitzerin den Ersatzschlüssel. Ähem."
+        }
+      ]
+    },
+    {
+      "id": "game_mm_snack_done-frontend-1",
+      "event": "game_mm_snack_done",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Mmmh. Code knacken macht hungrig. Also mich. Noch eine kleine Snackmission?"
+        }
+      ]
+    },
+    {
+      "id": "game_mm_snack_done-frontend-2",
+      "event": "game_mm_snack_done",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Der Donut war übrigens der Hauptgewinn. Für mich. Hihi, danke fürs Mitknobeln!"
+        }
+      ]
+    },
+    {
+      "id": "game_bj_welcome-frontend-1",
+      "event": "game_bj_welcome",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Willkommen an meinem VIP-Tisch! Die Karten mische ich höchstpersönlich. Aus sicherer Entfernung."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_reveal-frontend-1",
+      "event": "game_bj_reveal",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Deine Hände sind fertig. Ich decke jetzt die zweite Karte der Bank auf."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_win-frontend-1",
+      "event": "game_bj_win",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die Runde geht an unseren VIP-Gast! Sehr elegant. Fast so elegant wie meine Ansage."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_loss-frontend-1",
+      "event": "game_bj_loss",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Diese Runde gewinnt die Bank! Ich nehme den Applaus stellvertretend entgegen."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_draw-frontend-1",
+      "event": "game_bj_draw",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Gleichstand am VIP-Tisch! Beide bleiben würdevoll sitzen. Also ich zumindest."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_aside-frontend-1",
+      "event": "game_bj_aside",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Psst. Das Casino besteht gerade aus uns beiden. Aber die große Show kriegen wir trotzdem hin."
+        }
+      ]
+    },
+    {
+      "id": "game_quiz_release-frontend-1",
+      "event": "game_quiz_release",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "A, B, C oder D? Das Pult gehört jetzt dir! Ich warte hier ausgesprochen moderatorenhaft."
+        }
+      ]
+    },
+    {
+      "id": "game_quiz_lock-frontend-1",
+      "event": "game_quiz_lock",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die Antwort ist eingeloggt! Jetzt kommt die große Auflösung. Kurze dramatische Pause …"
+        }
+      ]
+    },
+    {
+      "id": "game_quiz_meta-frontend-1",
+      "event": "game_quiz_meta",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Das war meine professionelle Ansage. Innerlich habe ich gerade ein winziges bisschen mitgefiebert."
+        }
+      ]
+    },
+    {
+      "id": "game_quiz_wait-frontend-1",
+      "event": "game_quiz_wait",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Was wird es? A, B, C oder D? Keine Eile. Ich übe nur schon mal meinen bedeutungsvollen Blick."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_stand-frontend-1",
+      "event": "game_bj_stand",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Du bleibst bei dieser Hand. Ihre Karten bleiben so liegen."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_wait-frontend-1",
+      "event": "game_bj_wait",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Noch eine Karte? Oder bleiben? Ich kann hier auch sehr feierlich warten."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_player_ready-frontend-1",
+      "event": "game_bj_player_ready",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Deine Karten liegen. Du kannst eine Karte nehmen oder bleiben. Ein passendes Paar kannst du einmal teilen."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_hit-frontend-1",
+      "event": "game_bj_hit",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die Karte liegt. Möchtest du noch eine oder bleibst du?"
+        }
+      ]
+    },
+    {
+      "id": "game_bj_player_21-frontend-1",
+      "event": "game_bj_player_21",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Einundzwanzig! Für diese Hand brauchst du keine weitere Karte."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_player_bust-frontend-1",
+      "event": "game_bj_player_bust",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Oh, über einundzwanzig. Diese Hand ist überkauft und verliert."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_split-frontend-1",
+      "event": "game_bj_split",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Wir teilen dein Paar in zwei Hände. Jede bekommt jetzt eine Karte. Asse bekommen danach keine weitere Karte."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_second_hand-frontend-1",
+      "event": "game_bj_second_hand",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Jetzt spielst du mit deiner zweiten Hand weiter."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_dealer_draw-frontend-1",
+      "event": "game_bj_dealer_draw",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die nächste Karte der Bank liegt. Unter siebzehn muss ich noch ziehen."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_dealer_bust-frontend-1",
+      "event": "game_bj_dealer_bust",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die Bank ist überkauft. Deine Hände, die noch im Spiel sind, gewinnen gegen sie."
+        }
+      ]
+    },
+    {
+      "id": "game_player_win_quiet-frontend-1",
+      "event": "game_player_win_quiet",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die Runde geht an dich. Gut gespielt. Ich sammle mich kurz für die nächste."
+        }
+      ]
+    },
+    {
+      "id": "game_aiko_win_quiet-frontend-1",
+      "event": "game_aiko_win_quiet",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Diesmal habe ich gewonnen. Eine kleine Runde noch?"
+        }
+      ]
+    },
+    {
+      "id": "game_draw_quiet-frontend-1",
+      "event": "game_draw_quiet",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Unentschieden. Dann sind wir uns diesmal ebenbürtig."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_win_quiet-frontend-1",
+      "event": "game_bj_win_quiet",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Diese Runde geht an dich. Ich mische erst wieder, wenn du bereit bist."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_loss_quiet-frontend-1",
+      "event": "game_bj_loss_quiet",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die Bank gewinnt diese Runde. Lass dir ruhig Zeit für die nächste."
+        }
+      ]
+    },
+    {
+      "id": "game_bj_draw_quiet-frontend-1",
+      "event": "game_bj_draw_quiet",
+      "animation": "idle",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Insgesamt ein Gleichstand. Wenn du bereit bist, spielen wir weiter."
+        }
+      ]
+    }
+  ]
+}

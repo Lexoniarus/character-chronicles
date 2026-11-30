@@ -1,0 +1,4 @@
+# Browser simulation and local packaging dependencies (Python 3.11+).
+astronomy-engine==2.1.19
+pyjokes==0.8.3
+Pillow==11.3.0

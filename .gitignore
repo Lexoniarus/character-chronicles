@@ -1,0 +1,125 @@
+# Local Python environments, caches, type-checker state and test output
+__pycache__/
+*.py[cod]
+.venv/
+.venv-backup-*/
+venv/
+env/
+.tox/
+.nox/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.dmypy.json
+.dmypy.json.*
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Per-user configuration; only the documented, non-secret template is tracked
+.env
+.env.*
+!.env.example
+
+# Editors, desktop metadata and temporary files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Local saves, experimental databases and diagnostic logs
+# Includes the example save directory from .env.example.
+local-data/
+state.json
+# These authored dialogue resources are not personal save files.
+!/aiko_pet/data/dialogues/de/spontaneous/state.json
+!/aiko_pet/data/dialogues/de/plaudern/state.json
+*.aiko-save-backup
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.db-wal
+*.db-shm
+*.db-journal
+*.log
+logs/
+
+# Reproducible room builds and downloaded browser runtime (never user saves).
+/web/node_modules/
+/web/dist-*/
+/web/.runtime/
+/dist-room/
+/web/public/icon-192.png
+/web/public/icon-512.png
+
+# External fonts and generated distributions are not source assets
+*.ttf
+*.otf
+*.zip
+*.7z
+*.exe
+*.msi
+
+# Keep ZIP references, generation history and QA local. Track only rebuild inputs.
+/assets/aiko-anime-8-frames/**
+!/assets/aiko-anime-8-frames/LICENSE.md
+!/assets/aiko-anime-8-frames/IMPORT_README.md
+!/assets/aiko-anime-8-frames/IMPORT_MANIFEST.json
+!/assets/aiko-anime-8-frames/aiko-anime-compact/
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/catalog.json
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/*/
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/*/animation.json
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/*/frames/
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/*/frames/[0-9][0-9].png
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/attack/hand-foreground/
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/attack/hand-foreground/[0-9][0-9].png
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/look-directions/directions.json
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/look-directions/[0-9][0-9][0-9].png
+!/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/look-directions/[0-9][0-9][0-9]p5.png
+# Generic walking has no application caller; directional clips are used instead.
+/assets/aiko-anime-8-frames/aiko-anime-compact/animations-8/running/
+/aiko_pet/assets/frames/running/
+
+# Local VN review examples and rejected raster attempts are preserved outside Git.
+# See docs/UI_PREVIEW_HANDOFF.md for the shared reference bundle.
+/assets/ui-vn/v1/main-menu/
+/assets/ui-vn/v1/settings/
+/assets/ui-vn/v1/games/
+/assets/ui-vn/v1/controls/preview.html
+/assets/ui-vn/v1/controls/drafts/
+
+# Private Character Chronicles inputs, packages, and evidence
+*.vrm
+*.vrma
+*.glb
+*.gltf
+*.fbx
+*.blend
+*.blend1
+*.onnx
+*.safetensors
+*.bin
+/build-config.json
+/local-data/
+/private/
+/inputs/
+/QA/
+/playwright-report/
+/test-results/

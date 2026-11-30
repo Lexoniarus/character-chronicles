@@ -1,0 +1,392 @@
+/* Responsive controls over the full 3D world; no decorative playing mats. */
+.three-room .room-panel.game-panel {
+  --game-ui-scale: min(var(--ui-scale, 1), 1.25);
+  box-sizing: border-box;
+  zoom: var(--game-ui-scale);
+  inset: calc(12px / var(--game-ui-scale)) calc(12px / var(--game-ui-scale)) auto auto;
+  width: calc(min(640px, 58vw) / var(--game-ui-scale));
+  height: calc(min(640px, 100dvh - 82px) / var(--game-ui-scale));
+  max-height: none;
+  border-width: 4px;
+}
+.three-room .game-panel .panel-header {
+  flex-wrap: nowrap;
+  gap: 4px;
+  padding: 2px 6px;
+}
+.three-room .game-panel .panel-header h2 {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.15;
+}
+.three-room .game-panel .panel-header button {
+  min-height: 44px;
+  margin: 0;
+  padding: 4px;
+  border-width: 8px;
+  font-size: 13px;
+}
+.game-header-actions {
+  display: flex;
+  gap: 3px;
+}
+.three-room .game-panel .panel-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  padding: 4px;
+  overflow: hidden;
+  font-size: 13px;
+  line-height: 1.25;
+}
+.three-room .game-panel .game-view {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+}
+.three-room .game-view [hidden] {
+  display: none !important;
+}
+.three-room .game-panel .game-score,
+.three-room .game-panel .game-state {
+  margin: 2px 0;
+  min-height: 0;
+  font-size: 12px;
+}
+.three-room .game-panel .game-content {
+  min-height: 0;
+  min-width: 0;
+}
+.three-room .game-panel .panel-body button {
+  margin: 0;
+}
+.three-room .room-panel.table-game-panel {
+  inset: calc(12px / var(--game-ui-scale)) auto auto calc(8px / var(--game-ui-scale));
+  width: calc(min(300px, 29vw) / var(--game-ui-scale));
+  height: auto;
+  max-height: calc((100dvh - 82px) / var(--game-ui-scale));
+}
+.three-room .table-game-panel .game-content {
+  align-self: start;
+}
+.three-room .game-compact-speech {
+  box-sizing: border-box;
+  border-width: 6px;
+  padding: 2px;
+  zoom: 1 !important;
+}
+.three-room .game-compact-speech p {
+  font-size: 13px;
+  line-height: 1.3;
+}
+.three-room .game-compact-speech::after {
+  display: none;
+}
+
+.three-room [data-game='rps'] .game-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.three-room [data-game='rps'] .rps-choices {
+  flex: 1;
+}
+.three-room [data-game='rps'] .rps-choices img {
+  width: 40px;
+  height: 40px;
+}
+.three-room [data-game='rps'] .rps-player-hand,
+.three-room [data-game='rps'] .game-content > h3 {
+  display: none;
+}
+.three-room [data-game='rps'] .game-inline-prop.pet-rps-hand {
+  position: relative;
+  inset: auto !important;
+  width: 88px !important;
+  margin: 0;
+  padding: 2px;
+  border-width: 4px;
+  flex-shrink: 0;
+}
+.three-room .game-inline-prop.pet-rps-hand img {
+  width: 64px;
+  height: 64px;
+}
+.three-room [data-game='tic-tac-toe'] .game-content {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  justify-items: center;
+}
+.three-room .ttt-board {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.three-room [data-game='blackjack'] .game-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  align-content: center;
+}
+.three-room [data-game='blackjack'] {
+  grid-template-columns: 1fr 1fr !important;
+  grid-template-rows: auto minmax(0, 1fr) !important;
+}
+.three-room [data-game='blackjack'] .game-content {
+  grid-column: 1 / -1;
+}
+.three-room [data-game='blackjack'].bj-many-cards .game-content {
+  grid-template-columns: 1fr;
+  gap: 2px;
+}
+.three-room .blackjack-table {
+  width: 100%;
+  aspect-ratio: auto;
+  background-image: none !important;
+  margin: 0;
+}
+.three-room .blackjack-table .card-hand {
+  display: block;
+}
+.three-room .room-panel.game-panel[data-game='blackjack'],
+.three-room .room-panel.game-panel[data-game='rock_paper_scissors'] {
+  height: calc(min(300px, 100dvh - 82px) / var(--game-ui-scale));
+}
+.three-room .room-panel.game-panel[data-game='quiz'] {
+  height: calc(min(340px, 100dvh - 82px) / var(--game-ui-scale));
+}
+.three-room .room-panel.game-panel[data-game='mastermind'] {
+  height: calc(min(360px, 100dvh - 82px) / var(--game-ui-scale));
+}
+.three-room .room-panel.game-panel[data-game='tic_tac_toe'] {
+  height: calc(min(480px, 100dvh - 82px) / var(--game-ui-scale));
+}
+.three-room .blackjack-table .card-hand,
+.three-room .game-inline-prop.bj-dealer {
+  position: relative;
+  inset: auto !important;
+  width: 100% !important;
+  height: calc(var(--card-size, 96px) + 24px);
+  margin: 0;
+}
+.three-room .game-inline-prop.bj-dealer {
+  order: -1;
+}
+.three-room .card-hand h3,
+.three-room .bj-dealer strong {
+  display: block;
+  margin: 0 0 4px !important;
+  color: #3e4c61;
+  font-size: 12px;
+  text-align: center;
+}
+.three-room .card-hand img,
+.three-room .bj-dealer img,
+.three-room .bj-card-target {
+  position: absolute;
+  top: 22px;
+  left: calc(var(--card-inset, 0px) + var(--card-index, 0) * var(--card-step, 32px));
+  width: var(--card-size, 96px);
+  height: var(--card-size, 96px);
+  object-fit: contain;
+}
+.three-room .blackjack-table > p {
+  position: static;
+  margin: 3px 0 0;
+  font-size: 12px;
+}
+.three-room .game-inline-prop.bj-deck {
+  display: none;
+}
+
+.three-room [data-game='mastermind'] .game-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 32px 44px 44px 44px;
+  gap: 3px;
+  align-content: start;
+}
+.three-room [data-game='mastermind'] .game-content > p,
+.three-room [data-game='mastermind'] .mm-history,
+.three-room [data-game='mastermind'] .mm-history-pages,
+.three-room .game-inline-prop.mm-safe {
+  display: none;
+}
+.three-room .mm-code,
+.three-room .mm-palette,
+.three-room .mm-active {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0;
+}
+.three-room .mm-code-slot {
+  min-height: 28px;
+  height: 28px;
+  min-width: 34px;
+}
+.three-room .mm-code-slot .mm-piece {
+  width: 20px;
+  height: 20px;
+}
+.three-room .mm-code-slot small {
+  font-size: 8px;
+}
+.three-room .mm-color {
+  padding: 0;
+}
+.three-room .mm-color .mm-piece {
+  width: 26px;
+  height: 26px;
+}
+.three-room .mm-color span {
+  font-size: 9px;
+}
+.three-room .mm-active {
+  gap: 6px;
+}
+.three-room .mm-result .mm-palette,
+.three-room .mm-result .mm-submit,
+.three-room .mm-result .mm-clear {
+  display: none;
+}
+.three-room .mm-show-history .game-content {
+  grid-template-columns: 1fr;
+  grid-template-rows: minmax(0, 1fr) 44px;
+}
+.three-room .mm-show-history .game-content > :not(.mm-history):not(.mm-history-pages) {
+  display: none !important;
+}
+.three-room .mm-show-history .mm-history {
+  display: block;
+  max-height: none;
+  overflow: hidden;
+  padding: 2px;
+}
+.three-room .mm-show-history .mm-history-pages {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.three-room .mm-guess {
+  min-height: 36px;
+}
+.three-room .mm-row-pins .mm-piece {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+}
+
+.three-room [data-game='quiz'] .game-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.three-room .quiz-stage {
+  min-height: 0;
+  padding: 0;
+  background-image: none !important;
+  color: #3e4c61;
+}
+.three-room .quiz-stage img {
+  display: none;
+}
+.three-room .quiz-stage h3 {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #3e4c61;
+}
+.three-room .quiz-answers {
+  flex: 1;
+  min-height: 0;
+  gap: 4px;
+  padding: 0;
+  background: transparent;
+}
+.three-room .quiz-answers button {
+  min-height: 44px;
+  padding: 4px !important;
+  font-size: 13px;
+}
+.three-room .quiz-summary,
+.three-room .quiz-explanation {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.25;
+}
+.three-room .quiz-explanation:empty {
+  display: none;
+}
+
+@media (orientation: portrait) {
+  .three-room .room-panel.game-panel {
+    inset: auto calc(12px / var(--game-ui-scale)) calc(64px / var(--game-ui-scale));
+    width: calc((100vw - 24px) / var(--game-ui-scale));
+    height: calc(min(520px, 52dvh) / var(--game-ui-scale));
+  }
+  .three-room .room-panel.table-game-panel {
+    height: auto;
+    width: calc(min(300px, 100vw - 24px) / var(--game-ui-scale));
+  }
+}
+@media (orientation: portrait) and (max-width: 649px) {
+  .three-room [data-game='blackjack'] .game-content {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .three-room .room-panel.game-panel[data-game='blackjack'] {
+    height: calc(min(400px, 52dvh) / var(--game-ui-scale));
+  }
+}
+
+/* The preparation reserves exactly the same panel footprint as active play. */
+.three-room .room-panel.table-game-panel {
+  height: calc(160px / var(--game-ui-scale));
+}
+.game-preparation {
+  display: grid;
+  place-items: center;
+  flex: 1;
+  min-height: 0;
+  text-align: center;
+}
+
+/* One common dealer, two independently readable player hands. */
+.three-room [data-game='blackjack'].bj-split .blackjack-table {
+  display: contents;
+}
+.three-room [data-game='blackjack'].bj-split .game-content {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.three-room .card-hand.bj-active-hand {
+  outline: 2px solid #456bae;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.three-room .game-rule-settings {
+  grid-column: 1 / -1;
+  padding: 6px;
+}
+.three-room .game-rule-settings label {
+  display: block;
+  margin: 8px 0;
+}
+.three-room .game-rule-settings select,
+.three-room .game-rule-settings summary {
+  min-height: 44px;
+}
+@media (orientation: portrait) and (max-width: 649px) {
+  .three-room [data-game='blackjack'].bj-split .game-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .three-room [data-game='blackjack'].bj-split .bj-dealer {
+    grid-column: 1 / -1;
+  }
+}

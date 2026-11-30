@@ -1,0 +1,196 @@
+{
+  "catalogue_version": 3,
+  "language": "de",
+  "lines": [
+    {
+      "id": "camera-approach-positive-acquaintance",
+      "event": "camera_approach",
+      "animation": "idle",
+      "conditions": [
+        {
+          "emotional_states": [
+            "cheerful",
+            "proud",
+            "relieved",
+            "affectionate",
+            "satisfied",
+            "optimistic",
+            "carefree"
+          ]
+        }
+      ],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Oh, hallo. Schön, dass du vorbeischaust."
+        }
+      ],
+      "stages": [
+        "acquaintance"
+      ]
+    },
+    {
+      "id": "camera-approach-positive-close",
+      "event": "camera_approach",
+      "animation": "idle",
+      "conditions": [
+        {
+          "emotional_states": [
+            "cheerful",
+            "proud",
+            "relieved",
+            "affectionate",
+            "satisfied",
+            "optimistic",
+            "carefree"
+          ]
+        }
+      ],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Hey, da bist du ja. Schön, dich zu sehen!"
+        }
+      ],
+      "stages": [
+        "familiar",
+        "friend",
+        "close"
+      ]
+    },
+    {
+      "id": "camera-approach-downcast",
+      "event": "camera_approach",
+      "animation": "idle",
+      "conditions": [
+        {
+          "emotional_states": [
+            "downcast",
+            "lonely",
+            "subdued"
+          ]
+        }
+      ],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Hallo. Ich bin heute etwas stiller."
+        }
+      ]
+    },
+    {
+      "id": "camera-approach-firm",
+      "event": "camera_approach",
+      "animation": "idle",
+      "conditions": [
+        {
+          "emotional_states": [
+            "irritated",
+            "crowded",
+            "frustrated"
+          ]
+        }
+      ],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Hallo. Ich brauche gerade ein bisschen Ruhe."
+        }
+      ]
+    },
+    {
+      "id": "camera-approach-tense",
+      "event": "camera_approach",
+      "animation": "idle",
+      "conditions": [
+        {
+          "emotional_states": [
+            "tense"
+          ]
+        }
+      ],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Oh, hallo. Ich bin gerade etwas angespannt."
+        }
+      ]
+    },
+    {
+      "id": "camera-approach-neutral-acquaintance",
+      "event": "camera_approach",
+      "animation": "idle",
+      "conditions": [
+        {
+          "emotional_states": [
+            "calm",
+            "ambivalent",
+            "reserved"
+          ]
+        }
+      ],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Hallo. Du schaust nach mir?"
+        }
+      ],
+      "stages": [
+        "acquaintance"
+      ]
+    },
+    {
+      "id": "camera-approach-neutral-close",
+      "event": "camera_approach",
+      "animation": "idle",
+      "conditions": [
+        {
+          "emotional_states": [
+            "calm",
+            "ambivalent",
+            "reserved"
+          ]
+        }
+      ],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Hey. Was gibt’s?"
+        }
+      ],
+      "stages": [
+        "familiar",
+        "friend",
+        "close"
+      ]
+    }
+  ]
+}

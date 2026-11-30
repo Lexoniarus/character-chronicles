@@ -1,0 +1,16 @@
+{
+  "sourceRepository": "https://github.com/Lexoniarus/aiko-desktop-pet",
+  "sourceBranch": "integration/room-3d-city-ui",
+  "sourceCommit": "de86b39f84656915a5b2df24076f0d6a3b1bdb84",
+  "includesUncommittedChanges": true,
+  "sourceFileCount": 2879,
+  "importedFileCount": 1890,
+  "snapshotSHA256": "69c816a5e0273045bed2fd18413a685daf60e1234e624f9dd04762a79e9791e1",
+  "importedFileManifestSHA256": "0c1234ced0cb708c770d7a8fafa165281e8261426f31de7e5e901d834de55956",
+  "additionalSourceNotices": [
+    "aiko_pet/assets/items/LICENSE.md",
+    "aiko_pet/assets/mastermind/LICENSE.txt",
+    "aiko_pet/assets/ui/README.md",
+    "aiko_pet/assets/horoscope_book/v1/README.md"
+  ]
+}

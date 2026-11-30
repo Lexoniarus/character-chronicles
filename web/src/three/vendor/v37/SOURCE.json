@@ -1,0 +1,779 @@
+{
+  "archiveSHA256": "07a5a2c3a27fd664f2e1e670523767256a31fbc468e1bc5f4013ec4d9a6683bd",
+  "transpiler": "node v24.18.0 stripTypeScriptTypes transform",
+  "files": [
+    {
+      "source": "aiko.ts",
+      "file": "aiko.js",
+      "sourceSHA256": "eba0ca02900685db18fc0f27a858d7ecc9c92a8f572a17a57756b815ea29127e",
+      "importSHA256": "f4d880b391bc40fd5ef53e0a356979dda081a55dd4db04f9805001608575ed5d"
+    },
+    {
+      "source": "aikoExterior.ts",
+      "file": "aikoExterior.js",
+      "sourceSHA256": "d4d931a925b767cee84152c0377552f5331c9093f4f99904afff40228ae95175",
+      "importSHA256": "e0b9cfb99735f568ac082bd71ef1c85ea64af6a400e91f8527b71b08ac80aff5"
+    },
+    {
+      "source": "bathroom.ts",
+      "file": "bathroom.js",
+      "sourceSHA256": "26776360f471f915c4295a538ada8f6ada4a0ba2d44c2c69ab2eb1dbccff90b0",
+      "importSHA256": "7f57baaefbcf283e38f9603f74468cee3754b536ede480068d83ef15b2d8793d"
+    },
+    {
+      "source": "cameraMath.ts",
+      "file": "cameraMath.js",
+      "sourceSHA256": "4f654d78b263ad7f7bd49250709aa3ab92c42fcc027e9ce7c20a59747c8883a2",
+      "importSHA256": "df1bd8b5f1541ffa6b4561fe7ada78197a46e2bc4bb6ee038d50e8588f34ddf7"
+    },
+    {
+      "source": "districtScenery.ts",
+      "file": "districtScenery.js",
+      "sourceSHA256": "1605f9d4c0a9884702b7fbf3c7d152b031a159dc9b61a0f94a7e0dc313308d5f",
+      "importSHA256": "235b8c021791161cb1d6d8a7c011936eb0b49ebaf0363baad696db9b59413999"
+    },
+    {
+      "source": "duplexRoom.ts",
+      "file": "duplexRoom.js",
+      "sourceSHA256": "59c1e87ed2c46e8ad787ae00f6bb1ebb536e4152c13d4442c367aefbfe56a52c",
+      "importSHA256": "0cb87493c4d23e3afd9dabeca60fcdb9c3003d0d9dbb2983d81205b21be2f935",
+      "originalImportSHA256": "eb83d0c0ccceefd74ccd0a794eeb8a6612851dab7f863b2c6f9cebf5e3357324",
+      "localAdaptation": "Local adaptation: optional partitionPlan used for geometry and collisions; original plan remains the default."
+    },
+    {
+      "source": "duplexRoomGeometry.ts",
+      "file": "duplexRoomGeometry.js",
+      "sourceSHA256": "11d05a65495af5c7f93bd799690031f7408261a9a9b52f5e3a18929a2f8ac1e0",
+      "importSHA256": "a1b8a5d53c1edf87b37098036a62205e6fdaa9241a877dffa89db05f0b0ab7b2"
+    },
+    {
+      "source": "environmentStyle.ts",
+      "file": "environmentStyle.js",
+      "sourceSHA256": "f1bc66cf433038b42d96026a973d335e8ef7fbb5377fac6fe11d457ea5071744",
+      "importSHA256": "fcc6a4d797023a73249150830fe8761af1feb1393d13d8cb98053420ad9a5aa2"
+    },
+    {
+      "source": "furnitureFactory.ts",
+      "file": "furnitureFactory.js",
+      "sourceSHA256": "f8b6f58ac8f9d1f6e31f9d842708ddef7cd3c6d7c421a7c90a734dcf3ab339d7",
+      "importSHA256": "f2756b17eceee87b474bebdb97f97b741674040e9528c0c12e8d84764cc1b97f"
+    },
+    {
+      "source": "furnitureLayout.ts",
+      "file": "furnitureLayout.js",
+      "sourceSHA256": "a9c49f28c70e5f62fd7ead80a9064a4edd8a3fb9f8032bbed10b00cb75dfc8c2",
+      "importSHA256": "d4495dc06d9270bc0f19c97cda30d31a09282bb4a77710e8fb990ae600c34408"
+    },
+    {
+      "source": "groundedPath.ts",
+      "file": "groundedPath.js",
+      "sourceSHA256": "0b8aaaac75cf731cca1d8854914eb44ac19aae189ee965b9517c0416ec60edca",
+      "importSHA256": "1938d5d4ba8e5d1d1a37810f0501813302f98d13e46e0e6faa53583ed5704eeb"
+    },
+    {
+      "source": "interiorPartitions.ts",
+      "file": "interiorPartitions.js",
+      "sourceSHA256": "1a9ae42ae92f2702d513aa15d0240b281b8830141584a9c7a8b49e16428cc66c",
+      "importSHA256": "67339ac039f43fb28e495ff76667c93a502b4dbf13ba213b7f770f9a85198fc1",
+      "originalImportSHA256": "0cd59c66cdb916e0e3be18600bda52cb922c8086dabc6a44ee2663d8abe4d72e",
+      "localAdaptation": "Local adaptation: partitionObstacles accepts the same explicit partition plan as the renderer."
+    },
+    {
+      "source": "movement.ts",
+      "file": "movement.js",
+      "sourceSHA256": "c3d61511c589a34f0131ee857001abbf59d1f3788ab26f4d904a5ba71d4a8b43",
+      "importSHA256": "6318c2a42c1647eda42ce40a5eabe1fea808345e3a4dbb38d86ffdacb7f47351"
+    },
+    {
+      "source": "neighborhood.ts",
+      "file": "neighborhood.js",
+      "sourceSHA256": "5be1a64c84bb20e5b0a7e563adaee233bd8eb87aeecaac24f9aef22555c2b936",
+      "importSHA256": "4b72fcd0258bd011129a15a80a2ef90e4847d54b9be6f78e12799ae809f9ed79"
+    },
+    {
+      "source": "neighborhoodLandmarks.ts",
+      "file": "neighborhoodLandmarks.js",
+      "sourceSHA256": "3d7446a1276d160269c3dddbf73cbb0faea45ed02d2daa1f067e31d11a4b2026",
+      "importSHA256": "d0e8436303516d7f8a58896ac163b36f0e2f9c73b3cd9531a8d3c56b9733d6da"
+    },
+    {
+      "source": "neighborhoodPlan.ts",
+      "file": "neighborhoodPlan.js",
+      "sourceSHA256": "7d0e38bc126e418dec64e55494e68b266203067dd20c98c28c1a8bb16c7344c1",
+      "importSHA256": "405694119c8a85875af86cb913442ca0939c8832e8db4c2e199e26517ce37dad"
+    },
+    {
+      "source": "residentialHouseKit.ts",
+      "file": "residentialHouseKit.js",
+      "sourceSHA256": "b33b05171ffb187fd28841424c3996f5d1a98be71ad8bd3a18bf3ff024204396",
+      "importSHA256": "a83a133a9b50588997794300682e4029439593b93dc051b9ec81390124fc44e2"
+    },
+    {
+      "source": "residentialPlots.ts",
+      "file": "residentialPlots.js",
+      "sourceSHA256": "9f3b6bf723b3ab860805da67921a5be6cfff0bbb126b480d2a948ffc3568fbbe",
+      "importSHA256": "f6f5ff965fc0ad2395925579af6943b9f4af7945a8ee596964788ab12bea17a2"
+    },
+    {
+      "source": "room.ts",
+      "file": "room.js",
+      "sourceSHA256": "fae36f74023cbf28fd1a5d7950e241d32131d0b452594926d89e250758a95928",
+      "importSHA256": "1845691c05afd81e6ea578ee3a5ac8cb9394078e32a5a9429fcce01c1c3e32f3"
+    },
+    {
+      "source": "roomDetails.ts",
+      "file": "roomDetails.js",
+      "sourceSHA256": "0239f08ec61e19b3e0abff5c65880f020306e6b240132c16c31247c4db316799",
+      "importSHA256": "264d24f1d78f31827d5a2e69422802caa8e4a3217ae86715ebbf8ee02dae4a16"
+    },
+    {
+      "source": "sakuraWorldAdapter.ts",
+      "file": "sakuraWorldAdapter.js",
+      "sourceSHA256": "0a3b71ceb3d86dd41c781824f05ab7bc52dd6f34267f90b8fef3a4b770840ed4",
+      "importSHA256": "c8073e077eb5097f8ad09d263a48ed019cd313eae73bf8dd9bfb34b6baacce0b"
+    },
+    {
+      "source": "streetLayout.ts",
+      "file": "streetLayout.js",
+      "sourceSHA256": "3bb3c7fec34a923943e4a3f929480b992f332c96d11846136ec822190f5d18b2",
+      "importSHA256": "24e1607ed1e4858610fd8ca4ab04e5bf09d4c3a7b27370801b70014ef4b79925"
+    },
+    {
+      "source": "streetNetwork.ts",
+      "file": "streetNetwork.js",
+      "sourceSHA256": "2c70637e56a15d0eef5c81e8a3fd5c6828e9b2d7ebe54c7ba41b6df3e956ae50",
+      "importSHA256": "82c37e3a45fc8ed2760eb3ad8f7313ff98c1d2f5c968ba982482c8acf7d2dca8"
+    },
+    {
+      "source": "streetObjectPlan.ts",
+      "file": "streetObjectPlan.js",
+      "sourceSHA256": "bd3ad11a7a8e668e6cf2e62a86accd5f99bc286809df72463ff6031b22886e14",
+      "importSHA256": "845b5f61866fa32ac172c13ef055bca5a7ad8226b0cb06b7fbdce36cbba38b7d"
+    },
+    {
+      "source": "utilityNetwork.ts",
+      "file": "utilityNetwork.js",
+      "sourceSHA256": "03ecfeedbd6e748c244d70b8c59a2cc411172c2ff6c2c0496cfe2d88249bbeb0",
+      "importSHA256": "8225b66ced98d958f05949d2c0ea47592dba82dbc1b29f762185399eac7f3b29"
+    },
+    {
+      "source": "vendor/sakura-crossing/core/outline.js",
+      "file": "vendor/sakura-crossing/core/outline.js",
+      "sourceSHA256": "2dd4140244d1c730d8e3628051fcc1096e48acb429fbb1bed0508636717f082d",
+      "importSHA256": "2dd4140244d1c730d8e3628051fcc1096e48acb429fbb1bed0508636717f082d"
+    },
+    {
+      "source": "vendor/sakura-crossing/core/palette.js",
+      "file": "vendor/sakura-crossing/core/palette.js",
+      "sourceSHA256": "a99b8936e51c7e70ba3e1c9234f27f1832292117a536d537f0fbee54b717560e",
+      "importSHA256": "a99b8936e51c7e70ba3e1c9234f27f1832292117a536d537f0fbee54b717560e"
+    },
+    {
+      "source": "vendor/sakura-crossing/core/textures.js",
+      "file": "vendor/sakura-crossing/core/textures.js",
+      "sourceSHA256": "559740e2d42b72eac7f8845600ef7c6a66273e932838766540607e5adc433a2b",
+      "importSHA256": "559740e2d42b72eac7f8845600ef7c6a66273e932838766540607e5adc433a2b"
+    },
+    {
+      "source": "vendor/sakura-crossing/core/toon.js",
+      "file": "vendor/sakura-crossing/core/toon.js",
+      "sourceSHA256": "88dc1b495a30bd1b8c574c03b3c2c304aff4cfa67ab49c6b606c9d8e59003910",
+      "importSHA256": "88dc1b495a30bd1b8c574c03b3c2c304aff4cfa67ab49c6b606c9d8e59003910"
+    },
+    {
+      "source": "vendor/sakura-crossing/core/util.js",
+      "file": "vendor/sakura-crossing/core/util.js",
+      "sourceSHA256": "ad6ae63f647a7721dca59a38e5ff98e40a35d5008f6f98923a1ac94c475440cb",
+      "importSHA256": "ad6ae63f647a7721dca59a38e5ff98e40a35d5008f6f98923a1ac94c475440cb"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/alleys.js",
+      "file": "vendor/sakura-crossing/world/alleys.js",
+      "sourceSHA256": "23ab8558593ba4e8ff499c431748a3e31f30d5b9c2241dfbd93da88dcade27e7",
+      "importSHA256": "6599c2002854f23eea1211b5a4b94a62c7e34e5934b2e4d6247ad38a446bc6b9",
+      "originalImportSHA256": "23ab8558593ba4e8ff499c431748a3e31f30d5b9c2241dfbd93da88dcade27e7",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/approach.js",
+      "file": "vendor/sakura-crossing/world/approach.js",
+      "sourceSHA256": "6f1145ded5641eff0c02971257d4510f9c24323ede003bda3c29b12939f71c10",
+      "importSHA256": "71a2c848d7b4db63e6d7e22d20606a679530444dba87334773bb3e9feddacdbf",
+      "originalImportSHA256": "6f1145ded5641eff0c02971257d4510f9c24323ede003bda3c29b12939f71c10",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/blocks.js",
+      "file": "vendor/sakura-crossing/world/blocks.js",
+      "sourceSHA256": "d1aba2f1243773af668dd526bebf0462e5e2670a2e548cd0128d8239efe894b9",
+      "importSHA256": "51e8199e57e8b56e9aeaa2611fd482947b2522d6a036bc08262587f42011437d",
+      "originalImportSHA256": "d1aba2f1243773af668dd526bebf0462e5e2670a2e548cd0128d8239efe894b9",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/buildings.js",
+      "file": "vendor/sakura-crossing/world/buildings.js",
+      "sourceSHA256": "3583e417f9f61623cb3136c613ae176d0dddd4188d4b8d507a8af87c510951ed",
+      "importSHA256": "a1d07f4ec3879fcd22ba3eb02a0813c7d34135d5013b7dedae80dd0521d9279f",
+      "originalImportSHA256": "3583e417f9f61623cb3136c613ae176d0dddd4188d4b8d507a8af87c510951ed",
+      "localAdaptation": "Approved maisonette revision 5 facade geometry, single bathroom pane and live projection/depth synchronisation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/canal.js",
+      "file": "vendor/sakura-crossing/world/canal.js",
+      "sourceSHA256": "4d4f45e708a49128368241af4cacf1435dc8375dce0ea43daa35e6943e201c61",
+      "importSHA256": "4d4f45e708a49128368241af4cacf1435dc8375dce0ea43daa35e6943e201c61"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/cityNetwork.js",
+      "file": "vendor/sakura-crossing/world/cityNetwork.js",
+      "sourceSHA256": "ff5db14bc1b0f16782ed758b0dbc87e443cbb2494d17d7798366e66017841255",
+      "importSHA256": "ff5db14bc1b0f16782ed758b0dbc87e443cbb2494d17d7798366e66017841255"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/cityNetworkPlan.js",
+      "file": "vendor/sakura-crossing/world/cityNetworkPlan.js",
+      "sourceSHA256": "62937b245c72f42f427ab43e634b20e3b0a1fe4f380367dbcbd789e786c468be",
+      "importSHA256": "6d49b67aad6a3707cd7199940fe00c19c71ad45c21a931877a66ef2153e35660",
+      "originalImportSHA256": "62937b245c72f42f427ab43e634b20e3b0a1fe4f380367dbcbd789e786c468be",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md. Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/cityRelayout.js",
+      "file": "vendor/sakura-crossing/world/cityRelayout.js",
+      "sourceSHA256": "aa8dd557c3c7bf1fc91baf20d454d918746fff3f5296bd23d432eff1bf10f8fe",
+      "importSHA256": "e010a57903e259f72b9d5a8beb37a4fa15b167d5ba288c00e7d05d6d1a39f43d",
+      "originalImportSHA256": "aa8dd557c3c7bf1fc91baf20d454d918746fff3f5296bd23d432eff1bf10f8fe",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md. Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/cityRelayoutPlan.js",
+      "file": "vendor/sakura-crossing/world/cityRelayoutPlan.js",
+      "sourceSHA256": "ccf893e44579eabf64013e52dd19f6503ac9a158c2108f40fb419724543cf2f4",
+      "importSHA256": "0341cf19275b1695d18029333ff1f7698f96607d21e1b41e81cd5aea88873b2e",
+      "originalImportSHA256": "ccf893e44579eabf64013e52dd19f6503ac9a158c2108f40fb419724543cf2f4",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/cliffEcology.js",
+      "file": "vendor/sakura-crossing/world/cliffEcology.js",
+      "sourceSHA256": "bbf4cafd1bdfb65a2381e48e2ec561d3e428c2b66e656bb3d5b02e24f99f2282",
+      "importSHA256": "bbf4cafd1bdfb65a2381e48e2ec561d3e428c2b66e656bb3d5b02e24f99f2282"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/cliffPigment.js",
+      "file": "vendor/sakura-crossing/world/cliffPigment.js",
+      "sourceSHA256": "ef8413c44cb5706061067d9879115b435654ba751d3f74b4ab26604091aaadc5",
+      "importSHA256": "ef8413c44cb5706061067d9879115b435654ba751d3f74b4ab26604091aaadc5"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/cliffPlanting.js",
+      "file": "vendor/sakura-crossing/world/cliffPlanting.js",
+      "sourceSHA256": "329f360f80c363a200810f7b6b100f6027a8e97fc20e55770c4d97161fb18c10",
+      "importSHA256": "329f360f80c363a200810f7b6b100f6027a8e97fc20e55770c4d97161fb18c10"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/coastline.js",
+      "file": "vendor/sakura-crossing/world/coastline.js",
+      "sourceSHA256": "96f5c6748d05c572c64afa2dd858d0efdc5cc0660f955086519abd2f18f0306f",
+      "importSHA256": "96f5c6748d05c572c64afa2dd858d0efdc5cc0660f955086519abd2f18f0306f"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/details.js",
+      "file": "vendor/sakura-crossing/world/details.js",
+      "sourceSHA256": "f46ec290565f1abc34409059df8275297deb4029309f649491e1c9c4865e45f1",
+      "importSHA256": "f46ec290565f1abc34409059df8275297deb4029309f649491e1c9c4865e45f1"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/distantLandform.js",
+      "file": "vendor/sakura-crossing/world/distantLandform.js",
+      "sourceSHA256": "f413ab1424f09b0649b5a5825f3c962608b3298d1889d0921b4d71d973b130df",
+      "importSHA256": "f413ab1424f09b0649b5a5825f3c962608b3298d1889d0921b4d71d973b130df"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/distantLandscape.js",
+      "file": "vendor/sakura-crossing/world/distantLandscape.js",
+      "sourceSHA256": "c8e61e915eb988fcee9deb3ad3b95365bf3275a2111ba984784de52272288bb4",
+      "importSHA256": "c8e61e915eb988fcee9deb3ad3b95365bf3275a2111ba984784de52272288bb4"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/district.js",
+      "file": "vendor/sakura-crossing/world/district.js",
+      "sourceSHA256": "8950b00ddd5c76573acba20916f735584adbc3339a98aa18e04dd56d2adc5e62",
+      "importSHA256": "f0030533c13afa81a08e95080bdbd85a7a47198c03288f5ff273b373ee996315",
+      "originalImportSHA256": "8950b00ddd5c76573acba20916f735584adbc3339a98aa18e04dd56d2adc5e62",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md. Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/flatland.js",
+      "file": "vendor/sakura-crossing/world/flatland.js",
+      "sourceSHA256": "89a35ab0d01b28f393aa47640b93af87fec938c5fdc26f27cecbc067fc3995f4",
+      "importSHA256": "89a35ab0d01b28f393aa47640b93af87fec938c5fdc26f27cecbc067fc3995f4"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/gakkomae.js",
+      "file": "vendor/sakura-crossing/world/gakkomae.js",
+      "sourceSHA256": "64644433e2420645dc4ef4cdc40136d8453b18a4d3be5359fd226f43efdcc646",
+      "importSHA256": "64644433e2420645dc4ef4cdc40136d8453b18a4d3be5359fd226f43efdcc646"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/ground.js",
+      "file": "vendor/sakura-crossing/world/ground.js",
+      "sourceSHA256": "631daa87e5abd4b033625d721c60ad2ad0197d89b173f7967cf9ea0eae3f391f",
+      "importSHA256": "d0ca723956fb0393dec2d44f1ab75e86dd1824e331c2e451bfbe679019b8fd05",
+      "originalImportSHA256": "631daa87e5abd4b033625d721c60ad2ad0197d89b173f7967cf9ea0eae3f391f",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/hills.js",
+      "file": "vendor/sakura-crossing/world/hills.js",
+      "sourceSHA256": "aab827ab0ee5f5ff66b8a4510d506be68fda148072a215b2995e721520d28e66",
+      "importSHA256": "aab827ab0ee5f5ff66b8a4510d506be68fda148072a215b2995e721520d28e66"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/housing.js",
+      "file": "vendor/sakura-crossing/world/housing.js",
+      "sourceSHA256": "11225c5d4110580261cc338c9da74df988ac0bd103786d7da0a4e20d23d8d835",
+      "importSHA256": "a8eb6afeb2b82ee83182a00773aee6340c3522a213c9883d9e89be7022dac502",
+      "originalImportSHA256": "11225c5d4110580261cc338c9da74df988ac0bd103786d7da0a4e20d23d8d835",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/ichome.js",
+      "file": "vendor/sakura-crossing/world/ichome.js",
+      "sourceSHA256": "267570c2537748e4321dc4918e11fa23382cb27454c6e4d86522358bbc7bbfb1",
+      "importSHA256": "267570c2537748e4321dc4918e11fa23382cb27454c6e4d86522358bbc7bbfb1"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/index.js",
+      "file": "vendor/sakura-crossing/world/index.js",
+      "sourceSHA256": "06a120e11c6eaa72af46a1a9d7c587b4d73489429a999259ae382efa6249fca3",
+      "importSHA256": "aaca8fbf9597a739c063cfd8bcdcabbf475fbb4718d854a3789a0a2e6f89a2cd",
+      "originalImportSHA256": "06a120e11c6eaa72af46a1a9d7c587b4d73489429a999259ae382efa6249fca3",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md. Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/kawabata.js",
+      "file": "vendor/sakura-crossing/world/kawabata.js",
+      "sourceSHA256": "b65fdb218a073899bab851bdb9ae17203a022bce438012176444b71951d4716e",
+      "importSHA256": "b65fdb218a073899bab851bdb9ae17203a022bce438012176444b71951d4716e"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/koenmae.js",
+      "file": "vendor/sakura-crossing/world/koenmae.js",
+      "sourceSHA256": "e316adcf693ca53505136d88cb71119b239c387feba74b7be59525e9e4735367",
+      "importSHA256": "e316adcf693ca53505136d88cb71119b239c387feba74b7be59525e9e4735367"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/kohan.js",
+      "file": "vendor/sakura-crossing/world/kohan.js",
+      "sourceSHA256": "8d6e97828a37cb903ee8f3899deefc94edf695ca61718391efd2ea2a8f5615ba",
+      "importSHA256": "8d6e97828a37cb903ee8f3899deefc94edf695ca61718391efd2ea2a8f5615ba"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/lake.js",
+      "file": "vendor/sakura-crossing/world/lake.js",
+      "sourceSHA256": "d1683d508c549d8493188f795bf81bdfa6d81966c24e02ce683389ba3e5eb692",
+      "importSHA256": "d1683d508c549d8493188f795bf81bdfa6d81966c24e02ce683389ba3e5eb692"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/lakeform.js",
+      "file": "vendor/sakura-crossing/world/lakeform.js",
+      "sourceSHA256": "a65aee1314d25b4d4200769e34504d6dcf419f98b029d337b2a27a2992efa9cf",
+      "importSHA256": "a65aee1314d25b4d4200769e34504d6dcf419f98b029d337b2a27a2992efa9cf"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/lakeroad.js",
+      "file": "vendor/sakura-crossing/world/lakeroad.js",
+      "sourceSHA256": "f49c68c6e71ef6e10aafbd0ce0f69122a791951a9f8816d81309933a18b9acb7",
+      "importSHA256": "f49c68c6e71ef6e10aafbd0ce0f69122a791951a9f8816d81309933a18b9acb7"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/landform.js",
+      "file": "vendor/sakura-crossing/world/landform.js",
+      "sourceSHA256": "fe3dac19b7b3db8c688045b461c414d98413809b0c2cbb3427e644b2d91a4303",
+      "importSHA256": "fe3dac19b7b3db8c688045b461c414d98413809b0c2cbb3427e644b2d91a4303"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/library.js",
+      "file": "vendor/sakura-crossing/world/library.js",
+      "sourceSHA256": "c24ab9de57efa44cbf33c73cf1bd74bcdccded22409c991f7af8a467779a9a3f",
+      "importSHA256": "c24ab9de57efa44cbf33c73cf1bd74bcdccded22409c991f7af8a467779a9a3f"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/matsuri.js",
+      "file": "vendor/sakura-crossing/world/matsuri.js",
+      "sourceSHA256": "093dda434ba710bc5448869d2b22351dbbf1d76fd44bd1ee3c3e7daaeb59efd5",
+      "importSHA256": "093dda434ba710bc5448869d2b22351dbbf1d76fd44bd1ee3c3e7daaeb59efd5"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/nanachome.js",
+      "file": "vendor/sakura-crossing/world/nanachome.js",
+      "sourceSHA256": "ab67c9722843b173b46d86b26ae04e0042f6742f3753e9da7e354dfe3720615b",
+      "importSHA256": "e4d9d76b56caf06beb2b298734b522fde18c3b1adb4071c48c5ab46d34ae7441",
+      "originalImportSHA256": "ab67c9722843b173b46d86b26ae04e0042f6742f3753e9da7e354dfe3720615b",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/nichome.js",
+      "file": "vendor/sakura-crossing/world/nichome.js",
+      "sourceSHA256": "9b0909c5d3bfd4ee027f6b5bc8e3830413bcfb7bade2a665f107c641b9d8ff43",
+      "importSHA256": "40ebc6683b54dee6a785c8c9c94159b3e29ca19a86f6f97de0a195041df93601",
+      "originalImportSHA256": "9b0909c5d3bfd4ee027f6b5bc8e3830413bcfb7bade2a665f107c641b9d8ff43",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/northblock.js",
+      "file": "vendor/sakura-crossing/world/northblock.js",
+      "sourceSHA256": "ce6f5b5392a7ce2392e4ca95372f05387f8931e3bec4bf314a4ebe78d19fe11b",
+      "importSHA256": "f7eb922c90bb52a0f2d29783ac5202e426e0b8445ee4d6536c9162794f1363c3",
+      "originalImportSHA256": "ce6f5b5392a7ce2392e4ca95372f05387f8931e3bec4bf314a4ebe78d19fe11b",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md. Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/occupiedResidence.js",
+      "file": "vendor/sakura-crossing/world/occupiedResidence.js",
+      "sourceSHA256": "196cf927ea5803f44e58cfa83d90d2d21e4150b6f9d2a1c203101ed7bc331b26",
+      "importSHA256": "cde95048302094df5aeeacb9ad03ddd209c8964f202066f1c55ebd038b930faf",
+      "originalImportSHA256": "196cf927ea5803f44e58cfa83d90d2d21e4150b6f9d2a1c203101ed7bc331b26",
+      "localAdaptation": "Approved maisonette revision 5 facade geometry, single bathroom pane and live projection/depth synchronisation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/onsen.js",
+      "file": "vendor/sakura-crossing/world/onsen.js",
+      "sourceSHA256": "d0613b7dc14689d986a444fcafa1a6d706f852fa9789069b29bf1d971a3fb46d",
+      "importSHA256": "d0613b7dc14689d986a444fcafa1a6d706f852fa9789069b29bf1d971a3fb46d"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/overbridge.js",
+      "file": "vendor/sakura-crossing/world/overbridge.js",
+      "sourceSHA256": "84d9078c53c8192c70a8f43a6e59861dec491f4ba9ec49eecc6d45bd90e5d1ad",
+      "importSHA256": "84d9078c53c8192c70a8f43a6e59861dec491f4ba9ec49eecc6d45bd90e5d1ad"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/parkRelocation.js",
+      "file": "vendor/sakura-crossing/world/parkRelocation.js",
+      "sourceSHA256": "2986ea48da557c0d0e95fa710385ad17b1b681d2f7641efb3e7f4d21e4294d7c",
+      "importSHA256": "f2e393410ba6c545fbd44e0b907a5e2fd3d03a128335b212247481975c98b2cf",
+      "originalImportSHA256": "2986ea48da557c0d0e95fa710385ad17b1b681d2f7641efb3e7f4d21e4294d7c",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/petals.js",
+      "file": "vendor/sakura-crossing/world/petals.js",
+      "sourceSHA256": "876fb13019114308b2032685062b2857b43fb37edf200a3303cfa243e972c45c",
+      "importSHA256": "876fb13019114308b2032685062b2857b43fb37edf200a3303cfa243e972c45c"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/planet.js",
+      "file": "vendor/sakura-crossing/world/planet.js",
+      "sourceSHA256": "ebf051cbbd6c15920a58dd58132f3e1915baf84cbba8ab8d332d7c815097db4b",
+      "importSHA256": "ebf051cbbd6c15920a58dd58132f3e1915baf84cbba8ab8d332d7c815097db4b"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/plots.js",
+      "file": "vendor/sakura-crossing/world/plots.js",
+      "sourceSHA256": "ee18133c832a35abbb7fa7a558afe1e48e24c7d06e0c5f39764f7c6d6dac16a9",
+      "importSHA256": "ee18133c832a35abbb7fa7a558afe1e48e24c7d06e0c5f39764f7c6d6dac16a9"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/props.js",
+      "file": "vendor/sakura-crossing/world/props.js",
+      "sourceSHA256": "fc73055d0a4baba38c50e874bc8fb7026841dda18bf2481eacbfb4e9c55c3413",
+      "importSHA256": "b3c71b139a13c5b380e82230df3ab3d61a81533cdbe54a18f5a1563f0dc99cd0",
+      "originalImportSHA256": "fc73055d0a4baba38c50e874bc8fb7026841dda18bf2481eacbfb4e9c55c3413",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/railway.js",
+      "file": "vendor/sakura-crossing/world/railway.js",
+      "sourceSHA256": "349bc3612d762c7eda4caf9e746146469ad98164bfc52252c88da629dfe2a181",
+      "importSHA256": "349bc3612d762c7eda4caf9e746146469ad98164bfc52252c88da629dfe2a181"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/restcorner.js",
+      "file": "vendor/sakura-crossing/world/restcorner.js",
+      "sourceSHA256": "9f1f54d52c6709584b6875d00d21ee0098fcb5b4c03880d656fe281a67aef399",
+      "importSHA256": "9f1f54d52c6709584b6875d00d21ee0098fcb5b4c03880d656fe281a67aef399"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/roadAccess.js",
+      "file": "vendor/sakura-crossing/world/roadAccess.js",
+      "sourceSHA256": "1d01c7f3de3708a5c75124e3440fc47a11b8e5bc8b3fc55b0f88f81dec69bc8f",
+      "importSHA256": "1d01c7f3de3708a5c75124e3440fc47a11b8e5bc8b3fc55b0f88f81dec69bc8f"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/roadAccessPlan.js",
+      "file": "vendor/sakura-crossing/world/roadAccessPlan.js",
+      "sourceSHA256": "be620533805f5cd8b7143e55d860fad611ee595afb5f4cf87fcfcf6305559164",
+      "importSHA256": "be620533805f5cd8b7143e55d860fad611ee595afb5f4cf87fcfcf6305559164"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/rokuchome.js",
+      "file": "vendor/sakura-crossing/world/rokuchome.js",
+      "sourceSHA256": "b85e3c61a77bf26c6fcd4379218f0d3c2db482d5db20ed6af298ac81bf81e9e1",
+      "importSHA256": "3e5769e128162e83ee393b42a54beceb0bc08dfa6a9642bfc454e6208f7bd442",
+      "originalImportSHA256": "b85e3c61a77bf26c6fcd4379218f0d3c2db482d5db20ed6af298ac81bf81e9e1",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/school.js",
+      "file": "vendor/sakura-crossing/world/school.js",
+      "sourceSHA256": "e792feeae23baca367616e4e5973384640f4b285fd4a7ee599f4ed48a62fb766",
+      "importSHA256": "e792feeae23baca367616e4e5973384640f4b285fd4a7ee599f4ed48a62fb766"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/shop.js",
+      "file": "vendor/sakura-crossing/world/shop.js",
+      "sourceSHA256": "cf685e22c4bbf4f449396824418e1efed5213052e4458bc3c8100c3bcdcf2813",
+      "importSHA256": "cf685e22c4bbf4f449396824418e1efed5213052e4458bc3c8100c3bcdcf2813"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/shops.js",
+      "file": "vendor/sakura-crossing/world/shops.js",
+      "sourceSHA256": "6cf2052414c0eddd28c26a195151ffd46b214a2694d4d366d7fac8fc98b812b1",
+      "importSHA256": "e337a24087dd3f229c6571656d2a4f99edcb88c45c94ab963e21988457ebe088",
+      "originalImportSHA256": "6cf2052414c0eddd28c26a195151ffd46b214a2694d4d366d7fac8fc98b812b1",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/shotengai.js",
+      "file": "vendor/sakura-crossing/world/shotengai.js",
+      "sourceSHA256": "e029ad14083da5f731aee70ef6d9334a87c337b58006e0611b5f8047e242806a",
+      "importSHA256": "e029ad14083da5f731aee70ef6d9334a87c337b58006e0611b5f8047e242806a"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/showa.js",
+      "file": "vendor/sakura-crossing/world/showa.js",
+      "sourceSHA256": "2809e615944631b2a522a425045fa9a6aa9fa0d3616d94059223ad49869c20a4",
+      "importSHA256": "2809e615944631b2a522a425045fa9a6aa9fa0d3616d94059223ad49869c20a4"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/shrine.js",
+      "file": "vendor/sakura-crossing/world/shrine.js",
+      "sourceSHA256": "4f7c10790ad1f819c3bb1595f6a4b0dc14bb5bc7d11022f062224a0626447384",
+      "importSHA256": "4f7c10790ad1f819c3bb1595f6a4b0dc14bb5bc7d11022f062224a0626447384"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/street.js",
+      "file": "vendor/sakura-crossing/world/street.js",
+      "sourceSHA256": "2fa49c0a2a7efe24f81a69479c38d4100c3a0af1be1739343ae6edd4b9a8eca7",
+      "importSHA256": "6cc5db7611b54a716f0d6e36b7aeaffef46b07d8b12525847ad8bc6d0b8f93bc",
+      "originalImportSHA256": "2fa49c0a2a7efe24f81a69479c38d4100c3a0af1be1739343ae6edd4b9a8eca7",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/streetprops.js",
+      "file": "vendor/sakura-crossing/world/streetprops.js",
+      "sourceSHA256": "b7e1ee73a6262de86a0be54e9fb029b97bafc629d840aaf4843de76ff6c3c0fd",
+      "importSHA256": "66a7780d8055cb16a009be3261fcddc252b0f4676aa062a935c675fe3a2f5592",
+      "originalImportSHA256": "b7e1ee73a6262de86a0be54e9fb029b97bafc629d840aaf4843de76ff6c3c0fd",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/terrainPalette.js",
+      "file": "vendor/sakura-crossing/world/terrainPalette.js",
+      "sourceSHA256": "d1d77c6fbff7c75e8c0d38f165aa1ce9af0dbec309155ce539ea9b074d31ee1f",
+      "importSHA256": "d1d77c6fbff7c75e8c0d38f165aa1ce9af0dbec309155ce539ea9b074d31ee1f"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/terrainSeal.js",
+      "file": "vendor/sakura-crossing/world/terrainSeal.js",
+      "sourceSHA256": "114c0d236eda76fa3b5e3efe18198800130002f931fcf85aca1ea83f6b3b0c9e",
+      "importSHA256": "114c0d236eda76fa3b5e3efe18198800130002f931fcf85aca1ea83f6b3b0c9e"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/traffic.js",
+      "file": "vendor/sakura-crossing/world/traffic.js",
+      "sourceSHA256": "2c6ead4c7ba1316da703f233d8f3e60fae2ac2ba1bff7edd87a5fc3a7b55b7ea",
+      "importSHA256": "73fe07fc868a888d3020488137d6af29cf0140453872d355275d8698bf18fddb",
+      "originalImportSHA256": "2c6ead4c7ba1316da703f233d8f3e60fae2ac2ba1bff7edd87a5fc3a7b55b7ea",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md. Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/train.js",
+      "file": "vendor/sakura-crossing/world/train.js",
+      "sourceSHA256": "35f0fb7b9a2562dabdade7152b68d64d6a114b8f3de9410f692c2858142d65a6",
+      "importSHA256": "35f0fb7b9a2562dabdade7152b68d64d6a114b8f3de9410f692c2858142d65a6"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/trainRoute.js",
+      "file": "vendor/sakura-crossing/world/trainRoute.js",
+      "sourceSHA256": "05f5b91be03b48938a08230e60b8de35e41bb72624af01164061b49261dd306c",
+      "importSHA256": "05f5b91be03b48938a08230e60b8de35e41bb72624af01164061b49261dd306c"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/treeClearance.js",
+      "file": "vendor/sakura-crossing/world/treeClearance.js",
+      "sourceSHA256": "63528c3bbb144dda5fcee5a83e44e8abac89bedf9cee14df530c82f887da2eaa",
+      "importSHA256": "63528c3bbb144dda5fcee5a83e44e8abac89bedf9cee14df530c82f887da2eaa"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/trees.js",
+      "file": "vendor/sakura-crossing/world/trees.js",
+      "sourceSHA256": "6c86fe1fa8622414808200edd37378795787a27c8308c937402d632f4c021c15",
+      "importSHA256": "6c86fe1fa8622414808200edd37378795787a27c8308c937402d632f4c021c15"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/tsugakuro.js",
+      "file": "vendor/sakura-crossing/world/tsugakuro.js",
+      "sourceSHA256": "acb07c1021d415f32c757cb03ab9077a154b6a307d3b1a71e1c7ff0089b8ca7f",
+      "importSHA256": "acb07c1021d415f32c757cb03ab9077a154b6a307d3b1a71e1c7ff0089b8ca7f"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/tunnel.js",
+      "file": "vendor/sakura-crossing/world/tunnel.js",
+      "sourceSHA256": "69b65528efa3bca3705ca9fdac9bc812bc66e6d27ffa9b7bab4a470322cd78ea",
+      "importSHA256": "69b65528efa3bca3705ca9fdac9bc812bc66e6d27ffa9b7bab4a470322cd78ea"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/tunnelMountains.js",
+      "file": "vendor/sakura-crossing/world/tunnelMountains.js",
+      "sourceSHA256": "b3b1f848e45aad89e2738226cb0e67944215207e26a070f88f16283789ccaaec",
+      "importSHA256": "b3b1f848e45aad89e2738226cb0e67944215207e26a070f88f16283789ccaaec"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/uramachi.js",
+      "file": "vendor/sakura-crossing/world/uramachi.js",
+      "sourceSHA256": "8043dbf6f9fc2b4681bba337e43c63cc01731deaed56d96adf01b45e07542365",
+      "importSHA256": "c9ebebcf994e3da11860f0b992866cc0cb2f8537cb3a90fd3f02aaa656b71a16",
+      "originalImportSHA256": "8043dbf6f9fc2b4681bba337e43c63cc01731deaed56d96adf01b45e07542365",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/urayama.js",
+      "file": "vendor/sakura-crossing/world/urayama.js",
+      "sourceSHA256": "c761f22c9027393bbd6391ee8833ed653d9d0ed20c8b4ca3f84326bbc444989a",
+      "importSHA256": "b7d90b5a6023588d778175a64aa6075407d5ad82afb1cfa4f0e7db471dd598db",
+      "originalImportSHA256": "c761f22c9027393bbd6391ee8833ed653d9d0ed20c8b4ca3f84326bbc444989a",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md. Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/vehicles.js",
+      "file": "vendor/sakura-crossing/world/vehicles.js",
+      "sourceSHA256": "e2035c6b1dc4693c0ea6a6f0762e9c4589a756c6446a0cb50b3f8c304cac26a5",
+      "importSHA256": "50dca3f83eb35daca4644caa99bb5f348140f43cb69a33520b119ad6fb81fa45",
+      "originalImportSHA256": "e2035c6b1dc4693c0ea6a6f0762e9c4589a756c6446a0cb50b3f8c304cac26a5",
+      "localAdaptation": "Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/vending.js",
+      "file": "vendor/sakura-crossing/world/vending.js",
+      "sourceSHA256": "d710346088342b4f1ff5f20a1fcafbb780fe7c554acd10f1746153f5876d22cb",
+      "importSHA256": "d710346088342b4f1ff5f20a1fcafbb780fe7c554acd10f1746153f5876d22cb"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/worldZones.js",
+      "file": "vendor/sakura-crossing/world/worldZones.js",
+      "sourceSHA256": "f513c38620d248a51cf6ef44eb80416b47ac07f61e9e30e7772ce4e4d992a676",
+      "importSHA256": "f513c38620d248a51cf6ef44eb80416b47ac07f61e9e30e7772ce4e4d992a676"
+    },
+    {
+      "source": "vendor/sakura-crossing/world/yonchome.js",
+      "file": "vendor/sakura-crossing/world/yonchome.js",
+      "sourceSHA256": "0ec1932532e9b43a09cfb1ff7a8b7451f4c9b70d080abd6ffe9e55e5ba8dd35e",
+      "importSHA256": "662f14fb7efba4ed33f6683b64f6ef9cabc3282bdd0dedc1626e12ef36285166",
+      "originalImportSHA256": "0ec1932532e9b43a09cfb1ff7a8b7451f4c9b70d080abd6ffe9e55e5ba8dd35e",
+      "localAdaptation": "Local city layout revision 1: approved full-width main street, restored core frontage, complete parcel relocation, connected entrances, pedestrian pier and scenic road tunnel. See docs/room/3D_CITY_LAYOUT.md. Local city layout revision 2: connected roads, pedestrian access and complete parcel relocation."
+    },
+    {
+      "source": "vendor/sakura-crossing/world/zoneBoundaries.js",
+      "file": "vendor/sakura-crossing/world/zoneBoundaries.js",
+      "sourceSHA256": "4c8003bc22c71c0a2a266407c5892660e23ed12f1b548610c16bb7ff68d5e64c",
+      "importSHA256": "4c8003bc22c71c0a2a266407c5892660e23ed12f1b548610c16bb7ff68d5e64c"
+    },
+    {
+      "source": "vendor/sakura/palette.js",
+      "file": "vendor/sakura/palette.js",
+      "sourceSHA256": "a99b8936e51c7e70ba3e1c9234f27f1832292117a536d537f0fbee54b717560e",
+      "importSHA256": "a99b8936e51c7e70ba3e1c9234f27f1832292117a536d537f0fbee54b717560e"
+    },
+    {
+      "source": "vendor/sakura/post.js",
+      "file": "vendor/sakura/post.js",
+      "sourceSHA256": "07452bbe1245dd5e2c54799f791d324d5eefa6f0a5111f2687c5e45e9bdd4ff4",
+      "importSHA256": "51288b64bce7d3051f48c5d600cba9c5850ea49e52020848aeb65705215d5a62",
+      "originalImportSHA256": "07452bbe1245dd5e2c54799f791d324d5eefa6f0a5111f2687c5e45e9bdd4ff4",
+      "localAdaptation": "Approved maisonette revision 5 facade geometry, single bathroom pane and live projection/depth synchronisation."
+    },
+    {
+      "source": "vendor/sakura/toon.js",
+      "file": "vendor/sakura/toon.js",
+      "sourceSHA256": "4d7c73c38bd72d079d971ef1a4b9000218b8c762571ff371c98058ce350612d2",
+      "importSHA256": "4d7c73c38bd72d079d971ef1a4b9000218b8c762571ff371c98058ce350612d2"
+    },
+    {
+      "source": "wallVisibility.ts",
+      "file": "wallVisibility.js",
+      "sourceSHA256": "3ee2ecdbbb56057a3e2f35ace74a83b2f02d0d8988c6c3619796fa298e9dbd98",
+      "importSHA256": "8b8f592f62c08839358a7b02689b6997620b9a09ec4caa8bda96a3acb706835c"
+    },
+    {
+      "source": "worldScale.ts",
+      "file": "worldScale.js",
+      "sourceSHA256": "361369cb3aa50b44ae33793320a1080853721096475c181ff5ec20bfaec0f370",
+      "importSHA256": "5d714c90b92a09b837222983c6a4f3ab35ba804f083b29c4018b25af019af84f"
+    },
+    {
+      "source": "worldSurface.ts",
+      "file": "worldSurface.js",
+      "sourceSHA256": "4d499d5b8d7eda4eb8304d1052866c326e7bad15e948c2e49824b1b51e6669e2",
+      "importSHA256": "f55e6201d13598a2c4e3a3e5b38493783ad34bf56808be5aeedd8b8c0c9c00fd"
+    },
+    {
+      "source": "zoomDepth.ts",
+      "file": "zoomDepth.js",
+      "sourceSHA256": "c7fc624933bef54cd90d3897dd366b5e383a92145fd5672ce8be1d6bd649ef71",
+      "importSHA256": "8232db4528f9bf70108538c4feb3540493443458b932211c4b2b0ba9fd9a1dfe"
+    },
+    {
+      "source": null,
+      "file": "vendor/sakura-crossing/world/cityLayoutPlan.js",
+      "sourceSHA256": null,
+      "importSHA256": "e572e2de957f8ad253e6f505e99cc1ab296c0a34835d29a7404120dbd7ee99e7",
+      "localAuthored": true,
+      "localAdaptation": "Locally authored city layout revision 1; no original V37 source file."
+    },
+    {
+      "source": null,
+      "file": "vendor/sakura-crossing/world/cityGeometry.js",
+      "sourceSHA256": null,
+      "importSHA256": "53e796dcabd8d09748586dcc8408ad545063bb6c69756034f6de10a28ad438fa",
+      "localAuthored": true,
+      "localAdaptation": "Locally authored city layout revision 1; no original V37 source file."
+    },
+    {
+      "source": null,
+      "file": "vendor/sakura-crossing/world/cityParcel.js",
+      "sourceSHA256": null,
+      "importSHA256": "1f060570303a65027238505a8867eb20c2ffb83bb303fedf4a8bfd74e04220a1",
+      "localAuthored": true,
+      "localAdaptation": "Locally authored city layout revision 1; no original V37 source file."
+    },
+    {
+      "source": null,
+      "file": "vendor/sakura-crossing/world/cityDecorations.js",
+      "sourceSHA256": null,
+      "importSHA256": "f8babd6faa985bbc3f5cac8060c412e3eebaaa64b4906d555e44a338c17fa43e",
+      "localAuthored": true,
+      "localAdaptation": "Locally authored city layout revision 1; no original V37 source file."
+    },
+    {
+      "source": null,
+      "file": "vendor/sakura-crossing/world/cityAccess.js",
+      "sourceSHA256": null,
+      "importSHA256": "79ba6bddc3eaef178474be9028a558e19ee7ce108dd464a091cb50201b87fd43",
+      "localAuthored": true,
+      "localAdaptation": "Locally authored city pedestrian network and entrance inventory; no original V37 source file."
+    },
+    {
+      "source": null,
+      "file": "vendor/sakura-crossing/world/cityFootNetwork.js",
+      "sourceSHA256": null,
+      "importSHA256": "bd161cb3a63ac71653f64fcf49c9bc5be728affa8b0988dfd6956712acbe07c1",
+      "localAuthored": true,
+      "localAdaptation": "Locally authored city pedestrian network and entrance inventory; no original V37 source file."
+    }
+  ],
+  "localCityLayoutRevision": 2
+}

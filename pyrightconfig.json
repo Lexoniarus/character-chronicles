@@ -1,0 +1,15 @@
+{
+  "include": [
+    "aiko_pet",
+    "scripts/launch_character_chronicles.py",
+    "scripts/build_character_chronicles.py",
+    "scripts/run_character_checks.py"
+  ],
+  "exclude": [
+    "aiko_pet/assets",
+    "aiko_pet/data"
+  ],
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "standard",
+  "reportMissingTypeStubs": "none"
+}

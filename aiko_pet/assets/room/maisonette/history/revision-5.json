@@ -1,0 +1,762 @@
+{
+  "version": 2,
+  "id": "aiko-maisonette",
+  "revision": 5,
+  "unitsPerMetre": 100,
+  "floorOffset": 1000,
+  "floorRise": 2.55,
+  "walkSpeed": 1.23,
+  "spawn": {
+    "x": 620,
+    "depth": 400
+  },
+  "stair": {
+    "path": [
+      {
+        "x": -3.35,
+        "elevation": 0,
+        "z": -0.3
+      },
+      {
+        "x": -3.35,
+        "elevation": 0,
+        "z": -0.85
+      },
+      {
+        "x": -3.35,
+        "elevation": 1.275,
+        "z": -2.6
+      },
+      {
+        "x": -3.35,
+        "elevation": 1.275,
+        "z": -3.15
+      },
+      {
+        "x": -2.15,
+        "elevation": 1.275,
+        "z": -3.15
+      },
+      {
+        "x": -2.15,
+        "elevation": 1.275,
+        "z": -2.6
+      },
+      {
+        "x": -2.15,
+        "elevation": 2.55,
+        "z": -0.85
+      },
+      {
+        "x": -2.15,
+        "elevation": 2.55,
+        "z": -0.3
+      }
+    ],
+    "chart_x": 49,
+    "chart_start": 800,
+    "chart_end": 1000
+  },
+  "rooms": [
+    {
+      "id": "living",
+      "floor": 0,
+      "label": "Living room",
+      "bounds": [
+        -3.97,
+        1.485,
+        0.765,
+        3.78
+      ]
+    },
+    {
+      "id": "entry",
+      "floor": 0,
+      "label": "Entrance hall",
+      "bounds": [
+        1.615,
+        3.97,
+        0.765,
+        3.78
+      ]
+    },
+    {
+      "id": "hall-ground",
+      "floor": 0,
+      "label": "Hall",
+      "bounds": [
+        -3.97,
+        3.97,
+        -0.635,
+        0.635
+      ]
+    },
+    {
+      "id": "kitchen-dining",
+      "floor": 0,
+      "label": "Kitchen / dining",
+      "bounds": [
+        -1.385,
+        3.97,
+        -3.78,
+        -0.765
+      ]
+    },
+    {
+      "id": "stairs-ground",
+      "floor": 0,
+      "label": "U-stair",
+      "bounds": [
+        -3.97,
+        -1.515,
+        -3.78,
+        -0.765
+      ]
+    },
+    {
+      "id": "bedroom",
+      "floor": 1,
+      "label": "Bedroom / wardrobe",
+      "bounds": [
+        -3.97,
+        3.97,
+        0.765,
+        3.78
+      ]
+    },
+    {
+      "id": "hall-upper",
+      "floor": 1,
+      "label": "Upper hall",
+      "bounds": [
+        -3.97,
+        3.97,
+        -0.635,
+        0.635
+      ]
+    },
+    {
+      "id": "office",
+      "floor": 1,
+      "label": "Office",
+      "bounds": [
+        -1.385,
+        1.385,
+        -3.78,
+        -0.765
+      ]
+    },
+    {
+      "id": "bathroom",
+      "floor": 1,
+      "label": "Bathroom",
+      "bounds": [
+        1.515,
+        3.97,
+        -3.78,
+        -0.765
+      ]
+    },
+    {
+      "id": "stairs-upper",
+      "floor": 1,
+      "label": "Stair void / landing",
+      "bounds": [
+        -3.97,
+        -1.515,
+        -3.78,
+        -0.765
+      ]
+    }
+  ],
+  "walls": [
+    {
+      "id": "G-stair-kitchen",
+      "floor": 0,
+      "axis": "x",
+      "at": -1.45,
+      "from": -3.78,
+      "to": -0.7,
+      "openings": []
+    },
+    {
+      "id": "G-hall-stair",
+      "floor": 0,
+      "axis": "z",
+      "at": -0.7,
+      "from": -3.97,
+      "to": -1.45,
+      "openings": [
+        [
+          -3.9,
+          -2.8
+        ]
+      ]
+    },
+    {
+      "id": "G-hall-kitchen",
+      "floor": 0,
+      "axis": "z",
+      "at": -0.7,
+      "from": -1.45,
+      "to": 3.97,
+      "openings": [
+        [
+          -0.1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "G-hall-living",
+      "floor": 0,
+      "axis": "z",
+      "at": 0.7,
+      "from": -3.97,
+      "to": 1.55,
+      "openings": []
+    },
+    {
+      "id": "G-entry-living",
+      "floor": 0,
+      "axis": "x",
+      "at": 1.55,
+      "from": 0.7,
+      "to": 3.78,
+      "openings": [
+        [
+          1.25,
+          2.35
+        ]
+      ]
+    },
+    {
+      "id": "U-stair-office",
+      "floor": 1,
+      "axis": "x",
+      "at": -1.45,
+      "from": -3.78,
+      "to": -0.7,
+      "openings": []
+    },
+    {
+      "id": "U-office-bath",
+      "floor": 1,
+      "axis": "x",
+      "at": 1.45,
+      "from": -3.78,
+      "to": -0.7,
+      "openings": []
+    },
+    {
+      "id": "U-hall-stair",
+      "floor": 1,
+      "axis": "z",
+      "at": -0.7,
+      "from": -3.97,
+      "to": -1.45,
+      "openings": [
+        [
+          -2.7,
+          -1.6
+        ]
+      ]
+    },
+    {
+      "id": "U-hall-office",
+      "floor": 1,
+      "axis": "z",
+      "at": -0.7,
+      "from": -1.45,
+      "to": 1.45,
+      "openings": [
+        [
+          -0.55,
+          0.55
+        ]
+      ]
+    },
+    {
+      "id": "U-hall-bath",
+      "floor": 1,
+      "axis": "z",
+      "at": -0.7,
+      "from": 1.45,
+      "to": 3.97,
+      "openings": [
+        [
+          2.16,
+          3.26
+        ]
+      ]
+    },
+    {
+      "id": "U-hall-bedroom",
+      "floor": 1,
+      "axis": "z",
+      "at": 0.7,
+      "from": -3.97,
+      "to": 3.97,
+      "openings": [
+        [
+          -0.55,
+          0.55
+        ]
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "id": "entrance",
+      "floor": 0,
+      "wall": "front",
+      "kind": "door",
+      "center": 2.2,
+      "width": 0.96,
+      "bottomAboveFloor": 0,
+      "height": 2.05
+    },
+    {
+      "id": "living-window",
+      "floor": 0,
+      "wall": "front",
+      "kind": "window",
+      "center": -1.65,
+      "width": 1.7,
+      "bottomAboveFloor": 0.9,
+      "height": 1.2
+    },
+    {
+      "id": "kitchen-window",
+      "floor": 0,
+      "wall": "back",
+      "kind": "window",
+      "center": 0.1,
+      "width": 1.2,
+      "bottomAboveFloor": 1.1,
+      "height": 1
+    },
+    {
+      "id": "dining-window",
+      "floor": 0,
+      "wall": "back",
+      "kind": "window",
+      "center": 2.65,
+      "width": 1.2,
+      "bottomAboveFloor": 1.1,
+      "height": 1
+    },
+    {
+      "id": "stair-window",
+      "floor": 1,
+      "wall": "back",
+      "kind": "window",
+      "center": -2.75,
+      "width": 1.1,
+      "bottomAboveFloor": 0.85,
+      "height": 1.25
+    },
+    {
+      "id": "office-window",
+      "floor": 1,
+      "wall": "back",
+      "kind": "window",
+      "center": 0,
+      "width": 1.4,
+      "bottomAboveFloor": 0.85,
+      "height": 1.25
+    },
+    {
+      "id": "bath-window",
+      "floor": 1,
+      "wall": "back",
+      "kind": "frosted-window",
+      "center": 2.75,
+      "width": 1,
+      "bottomAboveFloor": 1.1,
+      "height": 1
+    },
+    {
+      "id": "bedroom-window-west",
+      "floor": 1,
+      "wall": "front",
+      "kind": "window",
+      "center": -1.9,
+      "width": 1.5,
+      "bottomAboveFloor": 0.85,
+      "height": 1.25
+    },
+    {
+      "id": "bedroom-window-east",
+      "floor": 1,
+      "wall": "front",
+      "kind": "window",
+      "center": 1.1,
+      "width": 1.5,
+      "bottomAboveFloor": 0.85,
+      "height": 1.25
+    }
+  ],
+  "floors": [
+    {
+      "bounds": {
+        "minX": -3.97,
+        "maxX": 3.97,
+        "minZ": -3.78,
+        "maxZ": 3.78
+      },
+      "radius": 0.21,
+      "obstacles": [
+        {
+          "minX": -1.515,
+          "maxX": -1.385,
+          "minZ": -3.78,
+          "maxZ": -0.7
+        },
+        {
+          "minX": -3.97,
+          "maxX": -3.9,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": -2.8,
+          "maxX": -1.45,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": -1.45,
+          "maxX": -0.1,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": 1,
+          "maxX": 3.97,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": -3.97,
+          "maxX": 1.55,
+          "minZ": 0.635,
+          "maxZ": 0.7649999999999999
+        },
+        {
+          "minX": 1.485,
+          "maxX": 1.615,
+          "minZ": 0.7,
+          "maxZ": 1.25
+        },
+        {
+          "minX": 1.485,
+          "maxX": 1.615,
+          "minZ": 2.35,
+          "maxZ": 3.78
+        },
+        {
+          "minX": -0.5,
+          "maxX": 1.6,
+          "minZ": -3.625,
+          "maxZ": -2.9749999999999996
+        },
+        {
+          "minX": -1.25,
+          "maxX": -0.55,
+          "minZ": -3.6,
+          "maxZ": -2.9
+        },
+        {
+          "minX": 2.0500000000000003,
+          "maxX": 2.85,
+          "minZ": -2.2,
+          "maxZ": -1
+        },
+        {
+          "minX": 1.5,
+          "maxX": 2,
+          "minZ": -1.85,
+          "maxZ": -1.35
+        },
+        {
+          "minX": 2.9,
+          "maxX": 3.4,
+          "minZ": -1.85,
+          "maxZ": -1.35
+        },
+        {
+          "minX": -3.8000000000000003,
+          "maxX": -2.9,
+          "minZ": 1,
+          "maxZ": 2.9
+        },
+        {
+          "minX": 0.25,
+          "maxX": 1.05,
+          "minZ": 2.125,
+          "maxZ": 2.9749999999999996
+        },
+        {
+          "minX": -2.425,
+          "maxX": -1.6749999999999998,
+          "minZ": 1.2999999999999998,
+          "maxZ": 2.6
+        },
+        {
+          "minX": -3.8249999999999997,
+          "maxX": -3.475,
+          "minZ": 3.05,
+          "maxZ": 3.75
+        },
+        {
+          "minX": 0.32499999999999996,
+          "maxX": 0.875,
+          "minZ": 3.075,
+          "maxZ": 3.625
+        },
+        {
+          "minX": -3.97,
+          "maxX": -1.515,
+          "minZ": -3.78,
+          "maxZ": -0.765
+        }
+      ]
+    },
+    {
+      "bounds": {
+        "minX": -3.97,
+        "maxX": 3.97,
+        "minZ": -3.78,
+        "maxZ": 3.78
+      },
+      "radius": 0.21,
+      "obstacles": [
+        {
+          "minX": -1.515,
+          "maxX": -1.385,
+          "minZ": -3.78,
+          "maxZ": -0.7
+        },
+        {
+          "minX": 1.385,
+          "maxX": 1.515,
+          "minZ": -3.78,
+          "maxZ": -0.7
+        },
+        {
+          "minX": -3.97,
+          "maxX": -2.7,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": -1.6,
+          "maxX": -1.45,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": -1.45,
+          "maxX": -0.55,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": 0.55,
+          "maxX": 1.45,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": 1.45,
+          "maxX": 2.16,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": 3.26,
+          "maxX": 3.97,
+          "minZ": -0.7649999999999999,
+          "maxZ": -0.635
+        },
+        {
+          "minX": -3.97,
+          "maxX": -0.55,
+          "minZ": 0.635,
+          "maxZ": 0.7649999999999999
+        },
+        {
+          "minX": 0.55,
+          "maxX": 3.97,
+          "minZ": 0.635,
+          "maxZ": 0.7649999999999999
+        },
+        {
+          "minX": -3.85,
+          "maxX": -1.65,
+          "minZ": 1.7499999999999998,
+          "maxZ": 3.3499999999999996
+        },
+        {
+          "minX": -3.8,
+          "maxX": -3.3,
+          "minZ": 0.95,
+          "maxZ": 1.45
+        },
+        {
+          "minX": 3.25,
+          "maxX": 3.8499999999999996,
+          "minZ": 1.65,
+          "maxZ": 3.15
+        },
+        {
+          "minX": -0.975,
+          "maxX": 0.6749999999999999,
+          "minZ": -3.6750000000000003,
+          "maxZ": -3.025
+        },
+        {
+          "minX": -0.475,
+          "maxX": 0.17500000000000002,
+          "minZ": -2.575,
+          "maxZ": -1.925
+        },
+        {
+          "minX": 2.75,
+          "maxX": 3.8499999999999996,
+          "minZ": -3.6500000000000004,
+          "maxZ": -2.55
+        },
+        {
+          "minX": 1.8,
+          "maxX": 2.4,
+          "minZ": -3.575,
+          "maxZ": -2.825
+        },
+        {
+          "minX": 3.2249999999999996,
+          "maxX": 3.875,
+          "minZ": -1.65,
+          "maxZ": -1.15
+        },
+        {
+          "minX": -3.97,
+          "maxX": -1.515,
+          "minZ": -3.78,
+          "maxZ": -0.765
+        }
+      ]
+    }
+  ],
+  "furniture": [
+    {
+      "id": "kitchen",
+      "logicalId": "kitchen",
+      "floor": 0,
+      "x": 0.55,
+      "z": -3.3,
+      "footprint": {
+        "width": 2.1,
+        "depth": 0.65
+      },
+      "surfaceHeight": 0.9,
+      "approaches": [
+        [
+          0.55,
+          -2.2
+        ]
+      ]
+    },
+    {
+      "id": "fridge",
+      "logicalId": "fridge",
+      "floor": 0,
+      "x": -0.9,
+      "z": -3.25,
+      "footprint": {
+        "width": 0.7,
+        "depth": 0.7
+      },
+      "surfaceHeight": 0,
+      "approaches": [
+        [
+          -0.9,
+          -2.4
+        ]
+      ]
+    },
+    {
+      "id": "coffee_table",
+      "logicalId": "table",
+      "floor": 0,
+      "x": -2.05,
+      "z": 1.95,
+      "footprint": {
+        "width": 0.75,
+        "depth": 1.3
+      },
+      "surfaceHeight": 0.48,
+      "approaches": [
+        [
+          -1.1,
+          1.95
+        ]
+      ]
+    },
+    {
+      "id": "plant",
+      "logicalId": "plant",
+      "floor": 0,
+      "x": 0.6,
+      "z": 3.35,
+      "footprint": {
+        "width": 0.55,
+        "depth": 0.55
+      },
+      "surfaceHeight": 0,
+      "approaches": [
+        [
+          -0.1,
+          3.35
+        ]
+      ]
+    },
+    {
+      "id": "bed",
+      "logicalId": "bed",
+      "floor": 1,
+      "x": -2.75,
+      "z": 2.55,
+      "footprint": {
+        "width": 2.2,
+        "depth": 1.6
+      },
+      "surfaceHeight": 0.5,
+      "approaches": [
+        [
+          -1.1,
+          2.55
+        ]
+      ]
+    },
+    {
+      "id": "desk",
+      "logicalId": "desk",
+      "floor": 1,
+      "x": -0.15,
+      "z": -3.35,
+      "footprint": {
+        "width": 1.65,
+        "depth": 0.65
+      },
+      "surfaceHeight": 0.75,
+      "approaches": [
+        [
+          1.05,
+          -2.6
+        ]
+      ]
+    }
+  ]
+}

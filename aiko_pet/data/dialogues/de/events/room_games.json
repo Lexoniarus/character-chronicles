@@ -1,0 +1,930 @@
+{
+  "catalogue_version": 3,
+  "language": "de",
+  "lines": [
+    {
+      "id": "room_game_intro_rock_paper_scissors_neutral_ready-1",
+      "event": "room_game_intro_rock_paper_scissors_neutral_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Schere, Stein, Papier spiele ich mit dir."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_rock_paper_scissors_neutral_quiet-1",
+      "event": "room_game_intro_rock_paper_scissors_neutral_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Schere, Stein, Papier spiele ich mit dir."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_rock_paper_scissors_win_ready-1",
+      "event": "room_game_intro_rock_paper_scissors_win_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Schere, Stein, Papier habe ich gewonnen."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_rock_paper_scissors_win_quiet-1",
+      "event": "room_game_intro_rock_paper_scissors_win_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Schere, Stein, Papier habe ich gewonnen."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_rock_paper_scissors_loss_ready-1",
+      "event": "room_game_intro_rock_paper_scissors_loss_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Schere, Stein, Papier ging an dich."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_rock_paper_scissors_loss_quiet-1",
+      "event": "room_game_intro_rock_paper_scissors_loss_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Schere, Stein, Papier ging an dich."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_rock_paper_scissors_draw_ready-1",
+      "event": "room_game_intro_rock_paper_scissors_draw_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Bei Schere, Stein, Papier stand es zuletzt unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_rock_paper_scissors_draw_quiet-1",
+      "event": "room_game_intro_rock_paper_scissors_draw_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Bei Schere, Stein, Papier stand es zuletzt unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_tic_tac_toe_neutral_ready-1",
+      "event": "room_game_intro_tic_tac_toe_neutral_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Eine Runde Tic-Tac-Toe spiele ich mit dir."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_tic_tac_toe_neutral_quiet-1",
+      "event": "room_game_intro_tic_tac_toe_neutral_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Eine Runde Tic-Tac-Toe spiele ich mit dir."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_tic_tac_toe_win_ready-1",
+      "event": "room_game_intro_tic_tac_toe_win_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Tic-Tac-Toe habe ich gewonnen."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_tic_tac_toe_win_quiet-1",
+      "event": "room_game_intro_tic_tac_toe_win_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Tic-Tac-Toe habe ich gewonnen."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_tic_tac_toe_loss_ready-1",
+      "event": "room_game_intro_tic_tac_toe_loss_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Tic-Tac-Toe ging an dich."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_tic_tac_toe_loss_quiet-1",
+      "event": "room_game_intro_tic_tac_toe_loss_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Tic-Tac-Toe ging an dich."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_tic_tac_toe_draw_ready-1",
+      "event": "room_game_intro_tic_tac_toe_draw_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Bei Tic-Tac-Toe stand es zuletzt unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_tic_tac_toe_draw_quiet-1",
+      "event": "room_game_intro_tic_tac_toe_draw_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Bei Tic-Tac-Toe stand es zuletzt unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_blackjack_neutral_ready-1",
+      "event": "room_game_intro_blackjack_neutral_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Blackjack können wir zusammen spielen."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_blackjack_neutral_quiet-1",
+      "event": "room_game_intro_blackjack_neutral_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Blackjack können wir zusammen spielen."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_blackjack_win_ready-1",
+      "event": "room_game_intro_blackjack_win_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Blackjack habe ich gewonnen."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_blackjack_win_quiet-1",
+      "event": "room_game_intro_blackjack_win_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Blackjack habe ich gewonnen."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_blackjack_loss_ready-1",
+      "event": "room_game_intro_blackjack_loss_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Blackjack ging an dich."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_blackjack_loss_quiet-1",
+      "event": "room_game_intro_blackjack_loss_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Blackjack ging an dich."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_blackjack_draw_ready-1",
+      "event": "room_game_intro_blackjack_draw_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Bei Blackjack stand es zuletzt unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_blackjack_draw_quiet-1",
+      "event": "room_game_intro_blackjack_draw_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Bei Blackjack stand es zuletzt unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_connect_four_neutral_ready-1",
+      "event": "room_game_intro_connect_four_neutral_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Eine Runde Vier gewinnt spiele ich mit dir."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_connect_four_neutral_quiet-1",
+      "event": "room_game_intro_connect_four_neutral_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Eine Runde Vier gewinnt spiele ich mit dir."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_connect_four_win_ready-1",
+      "event": "room_game_intro_connect_four_win_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Vier gewinnt habe ich gewonnen."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_connect_four_win_quiet-1",
+      "event": "room_game_intro_connect_four_win_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Vier gewinnt habe ich gewonnen."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_connect_four_loss_ready-1",
+      "event": "room_game_intro_connect_four_loss_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Vier gewinnt ging an dich."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_connect_four_loss_quiet-1",
+      "event": "room_game_intro_connect_four_loss_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Die letzte Runde Vier gewinnt ging an dich."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_connect_four_draw_ready-1",
+      "event": "room_game_intro_connect_four_draw_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Bei Vier gewinnt stand es zuletzt unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_connect_four_draw_quiet-1",
+      "event": "room_game_intro_connect_four_draw_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Bei Vier gewinnt stand es zuletzt unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_mastermind_neutral_ready-1",
+      "event": "room_game_intro_mastermind_neutral_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Du möchtest meinen Mastermind-Code knacken?"
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_mastermind_neutral_quiet-1",
+      "event": "room_game_intro_mastermind_neutral_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Du möchtest meinen Mastermind-Code knacken?"
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_mastermind_win_ready-1",
+      "event": "room_game_intro_mastermind_win_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Mein letzter Mastermind-Code ist ungeknackt geblieben."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_mastermind_win_quiet-1",
+      "event": "room_game_intro_mastermind_win_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Mein letzter Mastermind-Code ist ungeknackt geblieben."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_mastermind_loss_ready-1",
+      "event": "room_game_intro_mastermind_loss_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Meinen letzten Mastermind-Code hast du geknackt."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_mastermind_loss_quiet-1",
+      "event": "room_game_intro_mastermind_loss_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Meinen letzten Mastermind-Code hast du geknackt."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_mastermind_draw_ready-1",
+      "event": "room_game_intro_mastermind_draw_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Unser letztes Mastermind-Ergebnis war unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf unsere Runde."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_mastermind_draw_quiet-1",
+      "event": "room_game_intro_mastermind_draw_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Unser letztes Mastermind-Ergebnis war unentschieden."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns ganz in Ruhe spielen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_quiz_neutral_ready-1",
+      "event": "room_game_intro_quiz_neutral_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Ein paar Quizfragen können wir zusammen angehen."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf deine Antworten."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_quiz_neutral_quiet-1",
+      "event": "room_game_intro_quiz_neutral_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Ein paar Quizfragen können wir zusammen angehen."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns die Fragen ganz in Ruhe angehen."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_quiz_completed_ready-1",
+      "event": "room_game_intro_quiz_completed_ready",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Wir haben schon zusammen Quizfragen beantwortet."
+        },
+        {
+          "kind": "text",
+          "content": "Ich bin gespannt auf deine Antworten."
+        }
+      ]
+    },
+    {
+      "id": "room_game_intro_quiz_completed_quiet-1",
+      "event": "room_game_intro_quiz_completed_quiet",
+      "animation": "idle",
+      "presentation": "story",
+      "conditions": [],
+      "periods": [],
+      "weekdays": [],
+      "weight": 1,
+      "cooldown_seconds": 0,
+      "beats": [
+        {
+          "kind": "text",
+          "content": "Wir haben schon zusammen Quizfragen beantwortet."
+        },
+        {
+          "kind": "text",
+          "content": "Lass uns die Fragen ganz in Ruhe angehen."
+        }
+      ]
+    }
+  ]
+}

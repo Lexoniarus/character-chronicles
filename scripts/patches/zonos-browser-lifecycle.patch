@@ -1,0 +1,84 @@
+diff --git a/servers/web/src/client.ts b/servers/web/src/client.ts
+index 7c73061..5608ee5 100644
+--- a/servers/web/src/client.ts
++++ b/servers/web/src/client.ts
+@@ -12,6 +12,8 @@ import type { InMsg, OutMsg } from './worker';
+  *  came over the network (`fetched`; the rest from Cache Storage), for a bar and a download-rate ETA. */
+ export type Progress = LoadProgress;
+
++
++export function createEngine() {
+ interface Pending {
+   resolve: (r: Response) => void;
+   reject: (e: unknown) => void;
+@@ -84,7 +86,7 @@ codecWorker.onerror = ev => {
+   else for (const cb of fatalCbs) cb(msg);
+ };
+
+-export interface InitOptions {
++interface InitOptions {
+   /** Models directory URL (default: `?models=` or `/models/`). */
+   base?: string;
+   /** Keep downloaded shards in Cache Storage (default true). */
+@@ -93,7 +95,7 @@ export interface InitOptions {
+
+ /** Decode any browser-supported audio file to API-rate mono (downmix + resample), cropped to `maxSeconds`
+  *  (REFERENCE_AUDIO_MAX_SECONDS by default); `seconds` is the whole file's length. */
+-export async function decodeTo44k(bytes: ArrayBuffer, maxSeconds = REFERENCE_AUDIO_MAX_SECONDS):
++async function decodeTo44k(bytes: ArrayBuffer, maxSeconds = REFERENCE_AUDIO_MAX_SECONDS):
+     Promise<{ pcm: Float32Array; seconds: number }> {
+   const probe = new OfflineAudioContext(1, 1, SAMPLE_RATE);
+   const decoded = await probe.decodeAudioData(bytes);
+@@ -111,7 +113,7 @@ export async function decodeTo44k(bytes: ArrayBuffer, maxSeconds = REFERENCE_AUD
+ /** Each default voice's clip as 44.1 kHz mono (null-free: a clip that fails to decode is left out). */
+ async function defaultVoicesPcm(base: string): Promise<Record<string, Float32Array>> {
+   const voicesBase = new URL('voices/', base).href;
+-  const voices = await fetchJson<{ id: string; file: string }[]>(voicesBase + 'voices.json');
++  const voices = (await fetchJson<{ id: string; file: string }[]>(voicesBase + 'voices.json')).filter(v => v.id === 'default_c5e098c322aae901');
+   const out: Record<string, Float32Array> = {};
+   await Promise.all(voices.map(async v => {
+     try {
+@@ -124,7 +126,7 @@ async function defaultVoicesPcm(base: string): Promise<Record<string, Float32Arr
+   return out;
+ }
+
+-export const engine = {
++const engine = {
+   init(progress: (p: Progress) => void, opts: InitOptions = {}): Promise<void> {
+     onProgress = progress;
+     initPromise ??= (async () => {
+@@ -171,7 +173,7 @@ async function requestPcm(body: ArrayBuffer | null, route: { field: string; maxS
+ }
+
+ /** fetch() for the v2 API, served by the engine worker. Accepts a Request (openapi-fetch) or a URL plus init. */
+-export async function localFetch(input: RequestInfo | URL, init?: RequestInit): Promise<Response> {
++async function localFetch(input: RequestInfo | URL, init?: RequestInit): Promise<Response> {
+   const req = input instanceof Request ? input : null;
+   const url = new URL(req ? req.url : String(input), location.href);
+   const path = url.pathname + url.search;
+@@ -206,3 +208,12 @@ export async function localFetch(input: RequestInfo | URL, init?: RequestInit):
+   send({ type: 'req', id, method, path, headers, body, pcm: audio?.pcm, pcmSeconds: audio?.seconds }, transfer);
+   return promise;
+ }
++
++  return { engine, localFetch, decodeTo44k, dispose() {
++    const error = new DOMException('Engine disposed', 'AbortError');
++    initReject?.(error);
++    for (const p of pending.values()) { p.reject(error); try { p.controller?.error(error); } catch {} }
++    pending.clear(); worker.terminate(); codecWorker.terminate();
++    fatalCbs.length = encoderCbs.length = 0;
++  } };
++}
+diff --git a/servers/web/src/worker.ts b/servers/web/src/worker.ts
+index 8043899..de4f6ec 100644
+--- a/servers/web/src/worker.ts
++++ b/servers/web/src/worker.ts
+@@ -153,7 +153,7 @@ async function init(base: string, cache: boolean, voicesPcm: Record<string, Floa
+   const progress = (p: LoadProgress) => post({ type: 'progress', ...p });
+   const voicesBase = new URL('voices/', base).href;
+   const voicesRaw = await fetchJson<{ id: string; label: string; file: string; codes: string; embedding: string }[]>(
+-    voicesBase + 'voices.json');
++    voicesBase + 'voices.json').then(vs => vs.filter(v => v.id === 'default_c5e098c322aae901'));
+   const fetchBytes = async (rel: string) => {
+     const url = new URL(rel, voicesBase).href;
+     const r = await fetch(url);
