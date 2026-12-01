@@ -5,6 +5,11 @@ Flat Sakura metres are authoritative; positive Z points towards the beach.
 street retains its curve, 6.3 m asphalt and two 1.55 m sidewalks. School,
 railway, train and occupied Aiko residence retain their authored placement.
 
+This document describes the inherited city revision 2. The proposed Large
+replacement, its six parking spaces and the current spatial draft are indexed
+in [Konbini integration planning](KONBINI_INTEGRATION.md); they are not implemented
+by this city revision.
+
 ## Streets and endpoints
 
 - The beach continuation runs at X=-3.4 to Z=126. A shared plaza leads to a
@@ -91,9 +96,11 @@ This is a ground-level raster audit, not continuous mathematical certification
 of every point. Textured/instanced floors, upper-floor circulation and interiors
 are outside its coverage. Real WebGL screenshots and camera-control checks are
 performed separately at desktop and mobile sizes; browser fixtures, screenshots
-and the standalone preview stay outside Git under
-`lokale-daten/city-layout-2026-11-22/`. No running server or installed package is
-replaced by these source changes.
+and the standalone preview were kept outside Git under the historical Aiko
+capture location `E:/aiko-desktop-pet/lokale-daten/city-layout-2026-11-22/`.
+This is a provenance path, not a Character Chronicles capture directory or
+evidence of the proposed Large integration. No running server or installed
+package was replaced by those source changes.
 
 The source stage above is preserved in city commit `98b2526b`. Its later local
 integration with the responsive game UI is recorded in the

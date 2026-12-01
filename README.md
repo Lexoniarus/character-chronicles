@@ -4,6 +4,8 @@ Character Chronicles is the local 3D game derived from Aiko Desktop Pet's review
 
 The Python/Pyodide simulation remains authoritative; Three.js renders its state. The internal `aiko_pet` package name is retained to preserve behavior. This repository has independent Git history, browser storage and distribution identity. Existing Aiko Desktop Pet and Magical Handy Cats installations are separate projects.
 
+The [planning checkpoint](docs/PLANNING_STATUS.md) is the entry point for continuing the unfinished plan from another computer. The [Masterplan V0.2](docs/MASTERPLAN_V0_2.md) records the development direction for autonomous living, a shared World Core and a robot-operated supermarket proof of concept. The [completed Foundation and Reuse Audit](docs/audit/m0/README.md) identifies concrete reuse decisions, remaining gates and the implementation plan. POC implementation has not started.
+
 ## Local development
 
 Requires Python 3.11+ (tested locally with 3.14), Node 22.12+ and installed Google Chrome on Windows. No server is started during setup.
